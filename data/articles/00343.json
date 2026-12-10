@@ -305,6 +305,21 @@
     "funding": {
         "statement": "This work was supported by the Medical Research Council Prevention Research Partnership (\"ActEarly Programme\", Grant # MR/S037527/1) and UK Research and Innovation (Grant # MMR/X002837/1)."
     },
+    "disclosure": {
+        "content": [
+            {
+                "text": "No AI was used in the writing of this paper. AI assistance was used in debugging some of the code for the LifeSim Childhood model.",
+                "type": "paragraph"
+            }
+        ],
+        "title": "Use of generative AI and AI-assisted technologies"
+    },
+    "conflict": [
+        {
+            "text": "No competing interests reported.",
+            "type": "paragraph"
+        }
+    ],
     "dataSets": {
         "availability": [
             {
