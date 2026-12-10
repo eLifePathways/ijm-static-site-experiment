@@ -98,6 +98,8 @@ const articlesCollection = defineCollection({
       dataSets: dataSetsSchema.optional(),
       additionalFiles: z.unknown().optional(),
       ethics: z.unknown().optional(),
+      disclosure: z.unknown().optional(),
+      conflict: z.unknown().optional(),
     })
     .catchall(z.unknown()),
 });

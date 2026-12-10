@@ -20,6 +20,11 @@ interface AuthorInfo {
   orcid?: string;
 }
 
+interface BackmatterStatement {
+  title: string;
+  content: { type: string, text: string }[];
+}
+
 const { article } = Astro.props;
 const {
   id,
@@ -28,6 +33,9 @@ const {
   keywords,
   authors,
   funding,
+  ethics,
+  disclosure,
+  conflict,
   dataSets,
   acknowledgements,
   copyright,
@@ -38,7 +46,10 @@ const {
 } = article.data;
 
 const personAuthors = (authors ?? []).filter((a: { type: string }) => a.type === 'person') as AuthorInfo[];
+const ethicsParas = (ethics ?? []) as Array<{ text: string; type: string }>;
+const disclosureSection = (disclosure ?? []) as BackmatterStatement;
 const fundingStatement = (funding as { statement?: string } | undefined)?.statement ?? null;
+const conflictParas = (conflict ?? []) as Array<{ text: string; type: string }>;
 const availabilityParas = dataSets?.availability ?? [];
 const ackParas = (acknowledgements ?? []) as Array<{ text: string; type: string }>;
 const publishedLabel = status === 'poa' ? 'Preprint posted' : 'Version of Record published';
@@ -88,10 +99,33 @@ const hasTagsFooter = Boolean(type || (subjects && subjects.length > 0) || (keyw
       </section>
     )}
 
+    {ethicsParas.length > 0 && (
+      <section class="article-info__section">
+        <h3>Ethics</h3>
+        {ethicsParas.map((p) => <p set:html={p.text} />)}
+      </section>
+    )}
+
+    {disclosureSection && (
+      <section class="article-info__section">
+        <h3>{disclosureSection.title}</h3>
+        {disclosureSection.content && disclosureSection.content.length > 0 && (
+            disclosureSection.content.map((p) => <p set:html={p.text} /> )
+        )}
+      </section>
+    )}
+
     {fundingStatement && (
       <section class="article-info__section">
         <h3>Funding</h3>
         <p set:html={fundingStatement} />
+      </section>
+    )}
+
+    {conflictParas.length > 0 && (
+      <section class="article-info__section">
+        <h3>Conflict of Interest</h3>
+        {conflictParas.map((p) => <p set:html={p.text} />)}
       </section>
     )}
 
