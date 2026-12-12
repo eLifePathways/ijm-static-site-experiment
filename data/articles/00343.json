@@ -4,7 +4,7 @@
     "version": 1,
     "type": "research-article",
     "doi": "10.34196/ijm.00343",
-    "authorLine": "Shrathinth Venkatesh, Ieva Skarda ... Richard Cookson",
+    "authorLine": "Shrathinth Venkatesh et al.",
     "title": "LifeSim Childhood: Extrapolating Intervention Effects and Public Cost Savings from Birth to Adolescence in the UK",
     "published": "2026-09-18T00:00:00Z",
     "versionDate": "2026-09-18T00:00:00Z",
@@ -19,10 +19,6 @@
         {
             "id": "education",
             "name": "Education"
-        },
-        {
-            "id": "health",
-            "name": "Health"
         }
     ],
     "abstract": {
@@ -59,6 +55,7 @@
                     ]
                 }
             ],
+            "competingInterests": "No competing interests reported.",
             "emailAddresses": [
                 "shrathinth.venkatesh@york.ac.uk"
             ],
@@ -89,6 +86,7 @@
                     ]
                 }
             ],
+            "competingInterests": "No competing interests reported.",
             "name": {
                 "index": "Skarda, Ieva",
                 "preferred": "Ieva Skarda"
@@ -116,6 +114,7 @@
                     ]
                 }
             ],
+            "competingInterests": "No competing interests reported.",
             "name": {
                 "index": "Villadsen, Aase",
                 "preferred": "Aase Villadsen"
@@ -124,6 +123,7 @@
             "type": "person"
         },
         {
+            "competingInterests": "No competing interests reported.",
             "name": {
                 "index": "Asaria, Miqdad",
                 "preferred": "Miqdad Asaria"
@@ -151,6 +151,7 @@
                     ]
                 }
             ],
+            "competingInterests": "No competing interests reported.",
             "name": {
                 "index": "Boehnke, Jan R",
                 "preferred": "Jan R Boehnke"
@@ -178,6 +179,7 @@
                     ]
                 }
             ],
+            "competingInterests": "No competing interests reported.",
             "name": {
                 "index": "Brennan, Alan",
                 "preferred": "Alan Brennan"
@@ -186,6 +188,7 @@
             "type": "person"
         },
         {
+            "competingInterests": "No competing interests reported.",
             "name": {
                 "index": "Krekel, Christian",
                 "preferred": "Christian Krekel"
@@ -213,6 +216,7 @@
                     ]
                 }
             ],
+            "competingInterests": "No competing interests reported.",
             "name": {
                 "index": "Mon-Williams, Mark",
                 "preferred": "Mark Mon-Williams"
@@ -240,6 +244,7 @@
                     ]
                 }
             ],
+            "competingInterests": "No competing interests reported.",
             "name": {
                 "index": "Ploubidis, George",
                 "preferred": "George Ploubidis"
@@ -267,6 +272,7 @@
                     ]
                 }
             ],
+            "competingInterests": "No competing interests reported.",
             "name": {
                 "index": "Tiffin, Paul A",
                 "preferred": "Paul A Tiffin"
@@ -294,6 +300,7 @@
                     ]
                 }
             ],
+            "competingInterests": "No competing interests reported.",
             "name": {
                 "index": "Cookson, Richard",
                 "preferred": "Richard Cookson"
@@ -314,12 +321,6 @@
         ],
         "title": "Use of generative AI and AI-assisted technologies"
     },
-    "conflict": [
-        {
-            "text": "No competing interests reported.",
-            "type": "paragraph"
-        }
-    ],
     "dataSets": {
         "availability": [
             {
@@ -1670,51 +1671,56 @@
                 {
                     "name": {
                         "index": "Acton, C",
-                        "preferred": "Acton C"
+                        "preferred": "C Acton"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Johnson, HH",
-                        "preferred": "Johnson HH"
+                        "preferred": "HH Johnson"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Martin, R",
-                        "preferred": "Martin R"
+                        "preferred": "R Martin"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Raraty, D",
-                        "preferred": "Raraty D"
+                        "preferred": "D Raraty"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Taylor, A",
-                        "preferred": "Taylor A"
+                        "preferred": "A Taylor"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Willson, E",
-                        "preferred": "Willson E"
+                        "preferred": "E Willson"
                     },
                     "type": "person"
                 }
             ],
             "date": "2024",
-            "details": "UK National Audit Office, Technical Report HC 299",
             "id": "bib1",
-            "title": "UK National Audit Office",
-            "type": "unknown"
+            "publisher": {
+                "name": [
+                    "UK National Audit Office"
+                ]
+            },
+            "source": "Support for children and young people with special educational needs",
+            "title": "Support for children and young people with special educational needs",
+            "type": "report"
         },
         {
             "articleTitle": "Grandparents, moms, or dads? why children of teen mothers do worse in life",
@@ -1722,21 +1728,21 @@
                 {
                     "name": {
                         "index": "Aizer, A",
-                        "preferred": "Aizer A"
+                        "preferred": "A Aizer"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Devereux, P",
-                        "preferred": "Devereux P"
+                        "preferred": "P Devereux"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Salvanes, K",
-                        "preferred": "Salvanes K"
+                        "preferred": "K Salvanes"
                     },
                     "type": "person"
                 }
@@ -1759,28 +1765,28 @@
                 {
                     "name": {
                         "index": "Akasaki, M",
-                        "preferred": "Akasaki M"
+                        "preferred": "M Akasaki"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Ploubidis, GB",
-                        "preferred": "Ploubidis GB"
+                        "preferred": "GB Ploubidis"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Dodgeon, B",
-                        "preferred": "Dodgeon B"
+                        "preferred": "B Dodgeon"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Bonell, CP",
-                        "preferred": "Bonell CP"
+                        "preferred": "CP Bonell"
                     },
                     "type": "person"
                 }
@@ -1804,21 +1810,21 @@
                 {
                     "name": {
                         "index": "Almond, D",
-                        "preferred": "Almond D"
+                        "preferred": "D Almond"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Currie, J",
-                        "preferred": "Currie J"
+                        "preferred": "J Currie"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Duque, V",
-                        "preferred": "Duque V"
+                        "preferred": "V Duque"
                     },
                     "type": "person"
                 }
@@ -1841,28 +1847,28 @@
                 {
                     "name": {
                         "index": "Bailey, MJ",
-                        "preferred": "Bailey MJ"
+                        "preferred": "MJ Bailey"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Hoynes, H",
-                        "preferred": "Hoynes H"
+                        "preferred": "H Hoynes"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Rossin-Slater, M",
-                        "preferred": "Rossin-Slater M"
+                        "preferred": "M Rossin-Slater"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Walker, R",
-                        "preferred": "Walker R"
+                        "preferred": "R Walker"
                     },
                     "type": "person"
                 }
@@ -1886,21 +1892,21 @@
                 {
                     "name": {
                         "index": "Barr, A",
-                        "preferred": "Barr A"
+                        "preferred": "A Barr"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Eggleston, J",
-                        "preferred": "Eggleston J"
+                        "preferred": "J Eggleston"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Smith, AA",
-                        "preferred": "Smith AA"
+                        "preferred": "AA Smith"
                     },
                     "type": "person"
                 }
@@ -1923,14 +1929,14 @@
                 {
                     "name": {
                         "index": "Bastian, J",
-                        "preferred": "Bastian J"
+                        "preferred": "J Bastian"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Michelmore, K",
-                        "preferred": "Michelmore K"
+                        "preferred": "K Michelmore"
                     },
                     "type": "person"
                 }
@@ -1953,14 +1959,14 @@
                 {
                     "name": {
                         "index": "Baughman, RA",
-                        "preferred": "Baughman RA"
+                        "preferred": "RA Baughman"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Duchovny, N",
-                        "preferred": "Duchovny N"
+                        "preferred": "N Duchovny"
                     },
                     "type": "person"
                 }
@@ -1983,42 +1989,42 @@
                 {
                     "name": {
                         "index": "Berg, N",
-                        "preferred": "Berg N"
+                        "preferred": "N Berg"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Nummi, T",
-                        "preferred": "Nummi T"
+                        "preferred": "T Nummi"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Bean, CG",
-                        "preferred": "Bean CG"
+                        "preferred": "CG Bean"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Westerlund, H",
-                        "preferred": "Westerlund H"
+                        "preferred": "H Westerlund"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Virtanen, P",
-                        "preferred": "Virtanen P"
+                        "preferred": "P Virtanen"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Hammarstr\u00f6m, A",
-                        "preferred": "Hammarstr\u00f6m A"
+                        "preferred": "A Hammarstr\u00f6m"
                     },
                     "type": "person"
                 }
@@ -2042,28 +2048,28 @@
                 {
                     "name": {
                         "index": "Black, SE",
-                        "preferred": "Black SE"
+                        "preferred": "SE Black"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Devereux, PJ",
-                        "preferred": "Devereux PJ"
+                        "preferred": "PJ Devereux"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "L\u00f8ken, KV",
-                        "preferred": "L\u00f8ken KV"
+                        "preferred": "KV L\u00f8ken"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Salvanes, KG",
-                        "preferred": "Salvanes KG"
+                        "preferred": "KG Salvanes"
                     },
                     "type": "person"
                 }
@@ -2086,7 +2092,7 @@
                 {
                     "name": {
                         "index": "Blau, DM",
-                        "preferred": "Blau DM"
+                        "preferred": "DM Blau"
                     },
                     "type": "person"
                 }
@@ -2109,35 +2115,35 @@
                 {
                     "name": {
                         "index": "Bonin, E-M",
-                        "preferred": "Bonin E-M"
+                        "preferred": "E-M Bonin"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Stevens, M",
-                        "preferred": "Stevens M"
+                        "preferred": "M Stevens"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Beecham, J",
-                        "preferred": "Beecham J"
+                        "preferred": "J Beecham"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Byford, S",
-                        "preferred": "Byford S"
+                        "preferred": "S Byford"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Parsonage, M",
-                        "preferred": "Parsonage M"
+                        "preferred": "M Parsonage"
                     },
                     "type": "person"
                 }
@@ -2156,21 +2162,21 @@
                 {
                     "name": {
                         "index": "Brookes, M",
-                        "preferred": "Brookes M"
+                        "preferred": "M Brookes"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Goodall, E",
-                        "preferred": "Goodall E"
+                        "preferred": "E Goodall"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Heady, L",
-                        "preferred": "Heady L"
+                        "preferred": "L Heady"
                     },
                     "type": "person"
                 }
@@ -2186,72 +2192,77 @@
                 {
                     "name": {
                         "index": "Bryant, B",
-                        "preferred": "Bryant B"
+                        "preferred": "B Bryant"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Parish, N",
-                        "preferred": "Parish N"
+                        "preferred": "N Parish"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Swords, B",
-                        "preferred": "Swords B"
+                        "preferred": "B Swords"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Gray, P",
-                        "preferred": "Gray P"
+                        "preferred": "P Gray"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Kulawik, K",
-                        "preferred": "Kulawik K"
+                        "preferred": "K Kulawik"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Saied-Tessier, A",
-                        "preferred": "Saied-Tessier A"
+                        "preferred": "A Saied-Tessier"
                     },
                     "type": "person"
                 }
             ],
             "date": "2018",
-            "details": "Technical report, Department of Education",
             "id": "bib14",
-            "title": "Technical report, Department of Education",
-            "type": "unknown"
+            "publisher": {
+                "name": [
+                    "Department of Education"
+                ]
+            },
+            "source": "Alternative provision market analysis",
+            "title": "Alternative provision market analysis",
+            "type": "report"
         },
         {
             "authors": [
                 {
                     "name": {
                         "index": "Bullinger, LR",
-                        "preferred": "Bullinger LR"
+                        "preferred": "LR Bullinger"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Packham, A",
-                        "preferred": "Packham A"
+                        "preferred": "A Packham"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Raissian, KM",
-                        "preferred": "Raissian KM"
+                        "preferred": "KM Raissian"
                     },
                     "type": "person"
                 }
@@ -2263,8 +2274,8 @@
                     "National Bureau of Economic Research"
                 ]
             },
-            "source": "Technical report",
-            "title": "Technical report",
+            "source": "Effects of universal and unconditional cash transfers on child abuse and neglect [Technical report]",
+            "title": "Effects of universal and unconditional cash transfers on child abuse and neglect [Technical report]",
             "type": "report"
         },
         {
@@ -2273,42 +2284,42 @@
                 {
                     "name": {
                         "index": "Candelora, F",
-                        "preferred": "Candelora F"
+                        "preferred": "F Candelora"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Maritano, S",
-                        "preferred": "Maritano S"
+                        "preferred": "S Maritano"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Pizzi, C",
-                        "preferred": "Pizzi C"
+                        "preferred": "C Pizzi"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Richiardi, M",
-                        "preferred": "Richiardi M"
+                        "preferred": "M Richiardi"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Richiardi, L",
-                        "preferred": "Richiardi L"
+                        "preferred": "L Richiardi"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Boccia, D",
-                        "preferred": "Boccia D"
+                        "preferred": "D Boccia"
                     },
                     "type": "person"
                 }
@@ -2327,58 +2338,63 @@
                 {
                     "name": {
                         "index": "Chowdry, H",
-                        "preferred": "Chowdry H"
+                        "preferred": "H Chowdry"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Fitzsimons, P",
-                        "preferred": "Fitzsimons P"
+                        "preferred": "P Fitzsimons"
                     },
                     "type": "person"
                 }
             ],
             "date": "2016",
-            "details": "Technical report, Early Intervention Foundation",
             "id": "bib17",
-            "title": "Technical report, Early Intervention Foundation",
-            "type": "unknown"
+            "publisher": {
+                "name": [
+                    "Early Intervention Foundation"
+                ]
+            },
+            "source": "The cost of late intervention: Eif analysis",
+            "title": "The cost of late intervention: Eif analysis",
+            "type": "report"
         },
         {
             "authors": [
                 {
                     "name": {
                         "index": "Clark, A",
-                        "preferred": "Clark A"
+                        "preferred": "A Clark"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Fl\u00e8che, S",
-                        "preferred": "Fl\u00e8che S"
+                        "preferred": "S Fl\u00e8che"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Ward, G",
-                        "preferred": "Ward G"
+                        "preferred": "G Ward"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Powdthavee, N",
-                        "preferred": "Powdthavee N"
+                        "preferred": "N Powdthavee"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Layard, R",
-                        "preferred": "Layard R"
+                        "preferred": "R Layard"
                     },
                     "type": "person"
                 }
@@ -2394,21 +2410,21 @@
                 {
                     "name": {
                         "index": "Clark-Kauffman, E",
-                        "preferred": "Clark-Kauffman E"
+                        "preferred": "E Clark-Kauffman"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Duncan, GJ",
-                        "preferred": "Duncan GJ"
+                        "preferred": "GJ Duncan"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Morris, P",
-                        "preferred": "Morris P"
+                        "preferred": "P Morris"
                     },
                     "type": "person"
                 }
@@ -2431,14 +2447,14 @@
                 {
                     "name": {
                         "index": "Cooper, K",
-                        "preferred": "Cooper K"
+                        "preferred": "K Cooper"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Stewart, K",
-                        "preferred": "Stewart K"
+                        "preferred": "K Stewart"
                     },
                     "type": "person"
                 }
@@ -2461,56 +2477,56 @@
                 {
                     "name": {
                         "index": "Coughlan, CH",
-                        "preferred": "Coughlan CH"
+                        "preferred": "CH Coughlan"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Ruzangi, J",
-                        "preferred": "Ruzangi J"
+                        "preferred": "J Ruzangi"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Neale, FK",
-                        "preferred": "Neale FK"
+                        "preferred": "FK Neale"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Nezafat Maldonado, B",
-                        "preferred": "Nezafat Maldonado B"
+                        "preferred": "B Nezafat Maldonado"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Blair, M",
-                        "preferred": "Blair M"
+                        "preferred": "M Blair"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Bottle, A",
-                        "preferred": "Bottle A"
+                        "preferred": "A Bottle"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Saxena, S",
-                        "preferred": "Saxena S"
+                        "preferred": "S Saxena"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Hargreaves, D",
-                        "preferred": "Hargreaves D"
+                        "preferred": "D Hargreaves"
                     },
                     "type": "person"
                 }
@@ -2534,14 +2550,14 @@
                 {
                     "name": {
                         "index": "Cunha, F",
-                        "preferred": "Cunha F"
+                        "preferred": "F Cunha"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Heckman, J",
-                        "preferred": "Heckman J"
+                        "preferred": "J Heckman"
                     },
                     "type": "person"
                 }
@@ -2564,7 +2580,7 @@
                 {
                     "name": {
                         "index": "Currie, J",
-                        "preferred": "Currie J"
+                        "preferred": "J Currie"
                     },
                     "type": "person"
                 }
@@ -2586,14 +2602,14 @@
                 {
                     "name": {
                         "index": "Dahl, GB",
-                        "preferred": "Dahl GB"
+                        "preferred": "GB Dahl"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Lochner, L",
-                        "preferred": "Lochner L"
+                        "preferred": "L Lochner"
                     },
                     "type": "person"
                 }
@@ -2616,28 +2632,28 @@
                 {
                     "name": {
                         "index": "Dale, V",
-                        "preferred": "Dale V"
+                        "preferred": "V Dale"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Gutacker, N",
-                        "preferred": "Gutacker N"
+                        "preferred": "N Gutacker"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Bradshaw, J",
-                        "preferred": "Bradshaw J"
+                        "preferred": "J Bradshaw"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Bloor, K",
-                        "preferred": "Bloor K"
+                        "preferred": "K Bloor"
                     },
                     "type": "person"
                 }
@@ -2660,21 +2676,21 @@
                 {
                     "name": {
                         "index": "Dearing, E",
-                        "preferred": "Dearing E"
+                        "preferred": "E Dearing"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "McCartney, K",
-                        "preferred": "McCartney K"
+                        "preferred": "K McCartney"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Taylor, BA",
-                        "preferred": "Taylor BA"
+                        "preferred": "BA Taylor"
                     },
                     "type": "person"
                 }
@@ -2688,54 +2704,48 @@
             "volume": "42"
         },
         {
-            "articleTitle": "Child Health and Parental Responses to an Unconditional Cash Transfer at Birth",
             "authors": [
                 {
                     "name": {
                         "index": "de Gendre, A",
-                        "preferred": "de Gendre A"
+                        "preferred": "A de Gendre"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Lynch, J",
-                        "preferred": "Lynch J"
+                        "preferred": "J Lynch"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Meunier, A",
-                        "preferred": "Meunier A"
+                        "preferred": "A Meunier"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Pilkington, R",
-                        "preferred": "Pilkington R"
+                        "preferred": "R Pilkington"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Schurer, S",
-                        "preferred": "Schurer S"
+                        "preferred": "S Schurer"
                     },
                     "type": "person"
                 }
             ],
             "date": "2021",
-            "doi": "10.2139/ssrn.3917308",
+            "details": "IZA Discussion Papers 14693, SSRN Electronic Journal, 10.2139/ssrn.3917308",
             "id": "bib26",
-            "journal": "IZA Discussion Papers 14693",
-            "pages": {
-                "first": "1",
-                "last": "67",
-                "range": "1\u201367"
-            },
-            "type": "journal"
+            "title": "Child Health and Parental Responses to an Unconditional Cash Transfer at Birth",
+            "type": "unknown"
         },
         {
             "authors": [
@@ -2745,9 +2755,9 @@
                 }
             ],
             "date": "2024",
-            "details": "Technical report",
+            "details": "School funding statistics: Financial year 2023-24, Technical report",
             "id": "bib28",
-            "title": "Technical report",
+            "title": "School funding statistics: Financial year 2023-24",
             "type": "unknown"
         },
         {
@@ -2777,9 +2787,9 @@
                 }
             ],
             "date": "2025",
-            "details": "Technical report",
+            "details": "Costs of child poverty: A rapid evidence review of the effect of income on child outcomes, Technical report",
             "id": "bib30",
-            "title": "Technical report",
+            "title": "Costs of child poverty: A rapid evidence review of the effect of income on child outcomes",
             "type": "unknown"
         },
         {
@@ -2787,21 +2797,21 @@
                 {
                     "name": {
                         "index": "Doyle, M-A",
-                        "preferred": "Doyle M-A"
+                        "preferred": "M-A Doyle"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Schurer, S",
-                        "preferred": "Schurer S"
+                        "preferred": "S Schurer"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Guthridge, S",
-                        "preferred": "Guthridge S"
+                        "preferred": "S Guthridge"
                     },
                     "type": "person"
                 }
@@ -2817,21 +2827,21 @@
                 {
                     "name": {
                         "index": "Duncan, GJ",
-                        "preferred": "Duncan GJ"
+                        "preferred": "GJ Duncan"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Morris, PA",
-                        "preferred": "Morris PA"
+                        "preferred": "PA Morris"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Rodrigues, C",
-                        "preferred": "Rodrigues C"
+                        "preferred": "C Rodrigues"
                     },
                     "type": "person"
                 }
@@ -2851,7 +2861,7 @@
                 {
                     "name": {
                         "index": "East, CN",
-                        "preferred": "East CN"
+                        "preferred": "CN East"
                     },
                     "type": "person"
                 }
@@ -2874,14 +2884,14 @@
                 {
                     "name": {
                         "index": "Elstad, JI",
-                        "preferred": "Elstad JI"
+                        "preferred": "JI Elstad"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Bakken, A",
-                        "preferred": "Bakken A"
+                        "preferred": "A Bakken"
                     },
                     "type": "person"
                 }
@@ -2904,21 +2914,21 @@
                 {
                     "name": {
                         "index": "Fernald, LC",
-                        "preferred": "Fernald LC"
+                        "preferred": "LC Fernald"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Gertler, PJ",
-                        "preferred": "Gertler PJ"
+                        "preferred": "PJ Gertler"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Neufeld, LM",
-                        "preferred": "Neufeld LM"
+                        "preferred": "LM Neufeld"
                     },
                     "type": "person"
                 }
@@ -2941,14 +2951,14 @@
                 {
                     "name": {
                         "index": "Francesconi, M",
-                        "preferred": "Francesconi M"
+                        "preferred": "M Francesconi"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Heckman, JJ",
-                        "preferred": "Heckman JJ"
+                        "preferred": "JJ Heckman"
                     },
                     "type": "person"
                 }
@@ -2971,42 +2981,42 @@
                 {
                     "name": {
                         "index": "Freeman, JV",
-                        "preferred": "Freeman JV"
+                        "preferred": "JV Freeman"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Cole, TJ",
-                        "preferred": "Cole TJ"
+                        "preferred": "TJ Cole"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Chinn, S",
-                        "preferred": "Chinn S"
+                        "preferred": "S Chinn"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Jones, PR",
-                        "preferred": "Jones PR"
+                        "preferred": "PR Jones"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "White, EM",
-                        "preferred": "White EM"
+                        "preferred": "EM White"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Preece, MA",
-                        "preferred": "Preece MA"
+                        "preferred": "MA Preece"
                     },
                     "type": "person"
                 }
@@ -3029,14 +3039,14 @@
                 {
                     "name": {
                         "index": "Frijters, P",
-                        "preferred": "Frijters P"
+                        "preferred": "P Frijters"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Krekel, C",
-                        "preferred": "Krekel C"
+                        "preferred": "C Krekel"
                     },
                     "type": "person"
                 }
@@ -3057,28 +3067,28 @@
                 {
                     "name": {
                         "index": "Garc\u00eda, JL",
-                        "preferred": "Garc\u00eda JL"
+                        "preferred": "JL Garc\u00eda"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Heckman, JJ",
-                        "preferred": "Heckman JJ"
+                        "preferred": "JJ Heckman"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Leaf, DE",
-                        "preferred": "Leaf DE"
+                        "preferred": "DE Leaf"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Prados, MJ",
-                        "preferred": "Prados MJ"
+                        "preferred": "MJ Prados"
                     },
                     "type": "person"
                 }
@@ -3101,14 +3111,14 @@
                 {
                     "name": {
                         "index": "Gennetian, LA",
-                        "preferred": "Gennetian LA"
+                        "preferred": "LA Gennetian"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Miller, C",
-                        "preferred": "Miller C"
+                        "preferred": "C Miller"
                     },
                     "type": "person"
                 }
@@ -3132,42 +3142,42 @@
                 {
                     "name": {
                         "index": "Gondek, D",
-                        "preferred": "Gondek D"
+                        "preferred": "D Gondek"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Bann, D",
-                        "preferred": "Bann D"
+                        "preferred": "D Bann"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Brown, M",
-                        "preferred": "Brown M"
+                        "preferred": "M Brown"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Hamer, M",
-                        "preferred": "Hamer M"
+                        "preferred": "M Hamer"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Sullivan, A",
-                        "preferred": "Sullivan A"
+                        "preferred": "A Sullivan"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Ploubidis, GB",
-                        "preferred": "Ploubidis GB"
+                        "preferred": "GB Ploubidis"
                     },
                     "type": "person"
                 }
@@ -3187,21 +3197,21 @@
                 {
                     "name": {
                         "index": "Goodman, R",
-                        "preferred": "Goodman R"
+                        "preferred": "R Goodman"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Renfrew, D",
-                        "preferred": "Renfrew D"
+                        "preferred": "D Renfrew"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Mullick, M",
-                        "preferred": "Mullick M"
+                        "preferred": "M Mullick"
                     },
                     "type": "person"
                 }
@@ -3224,35 +3234,35 @@
                 {
                     "name": {
                         "index": "Goodman, R",
-                        "preferred": "Goodman R"
+                        "preferred": "R Goodman"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Ford, T",
-                        "preferred": "Ford T"
+                        "preferred": "T Ford"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Simmons, H",
-                        "preferred": "Simmons H"
+                        "preferred": "H Simmons"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Gatward, R",
-                        "preferred": "Gatward R"
+                        "preferred": "R Gatward"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Meltzer, H",
-                        "preferred": "Meltzer H"
+                        "preferred": "H Meltzer"
                     },
                     "type": "person"
                 }
@@ -3276,21 +3286,21 @@
                 {
                     "name": {
                         "index": "Hale, DR",
-                        "preferred": "Hale DR"
+                        "preferred": "DR Hale"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Bevilacqua, L",
-                        "preferred": "Bevilacqua L"
+                        "preferred": "L Bevilacqua"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Viner, RM",
-                        "preferred": "Viner RM"
+                        "preferred": "RM Viner"
                     },
                     "type": "person"
                 }
@@ -3314,14 +3324,14 @@
                 {
                     "name": {
                         "index": "Hamad, R",
-                        "preferred": "Hamad R"
+                        "preferred": "R Hamad"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Rehkopf, DH",
-                        "preferred": "Rehkopf DH"
+                        "preferred": "DH Rehkopf"
                     },
                     "type": "person"
                 }
@@ -3345,7 +3355,7 @@
                 {
                     "name": {
                         "index": "Heckman, JJ",
-                        "preferred": "Heckman JJ"
+                        "preferred": "JJ Heckman"
                     },
                     "type": "person"
                 }
@@ -3364,14 +3374,14 @@
                 {
                     "name": {
                         "index": "Hertzman, C",
-                        "preferred": "Hertzman C"
+                        "preferred": "C Hertzman"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Boyce, T",
-                        "preferred": "Boyce T"
+                        "preferred": "T Boyce"
                     },
                     "type": "person"
                 }
@@ -3394,35 +3404,35 @@
                 {
                     "name": {
                         "index": "Hill, HD",
-                        "preferred": "Hill HD"
+                        "preferred": "HD Hill"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Morris, P",
-                        "preferred": "Morris P"
+                        "preferred": "P Morris"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Gennetian, LA",
-                        "preferred": "Gennetian LA"
+                        "preferred": "LA Gennetian"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Wolf, S",
-                        "preferred": "Wolf S"
+                        "preferred": "S Wolf"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Tubbs, C",
-                        "preferred": "Tubbs C"
+                        "preferred": "C Tubbs"
                     },
                     "type": "person"
                 }
@@ -3445,21 +3455,21 @@
                 {
                     "name": {
                         "index": "Jones, LE",
-                        "preferred": "Jones LE"
+                        "preferred": "LE Jones"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Milligan, K",
-                        "preferred": "Milligan K"
+                        "preferred": "K Milligan"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Stabile, M",
-                        "preferred": "Stabile M"
+                        "preferred": "M Stabile"
                     },
                     "type": "person"
                 }
@@ -3481,28 +3491,28 @@
                 {
                     "name": {
                         "index": "Kelly, E",
-                        "preferred": "Kelly E"
+                        "preferred": "E Kelly"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Lee, T",
-                        "preferred": "Lee T"
+                        "preferred": "T Lee"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Sibieta, L",
-                        "preferred": "Sibieta L"
+                        "preferred": "L Sibieta"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Waters, T",
-                        "preferred": "Waters T"
+                        "preferred": "T Waters"
                     },
                     "type": "person"
                 }
@@ -3533,77 +3543,77 @@
                 {
                     "name": {
                         "index": "Kessler, RC",
-                        "preferred": "Kessler RC"
+                        "preferred": "RC Kessler"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Barker, PR",
-                        "preferred": "Barker PR"
+                        "preferred": "PR Barker"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Colpe, LJ",
-                        "preferred": "Colpe LJ"
+                        "preferred": "LJ Colpe"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Epstein, JF",
-                        "preferred": "Epstein JF"
+                        "preferred": "JF Epstein"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Gfroerer, JC",
-                        "preferred": "Gfroerer JC"
+                        "preferred": "JC Gfroerer"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Hiripi, E",
-                        "preferred": "Hiripi E"
+                        "preferred": "E Hiripi"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Howes, MJ",
-                        "preferred": "Howes MJ"
+                        "preferred": "MJ Howes"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Normand, S-L",
-                        "preferred": "Normand S-L"
+                        "preferred": "S-L Normand"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Manderscheid, RW",
-                        "preferred": "Manderscheid RW"
+                        "preferred": "RW Manderscheid"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Walters, EE",
-                        "preferred": "Walters EE"
+                        "preferred": "EE Walters"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Zaslavsky, AM",
-                        "preferred": "Zaslavsky AM"
+                        "preferred": "AM Zaslavsky"
                     },
                     "type": "person"
                 }
@@ -3621,21 +3631,21 @@
                 {
                     "name": {
                         "index": "Ko, H",
-                        "preferred": "Ko H"
+                        "preferred": "H Ko"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Howland, RE",
-                        "preferred": "Howland RE"
+                        "preferred": "RE Howland"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Glied, SA",
-                        "preferred": "Glied SA"
+                        "preferred": "SA Glied"
                     },
                     "type": "person"
                 }
@@ -3647,8 +3657,8 @@
                     "National Bureau of Economic Research"
                 ]
             },
-            "source": "Technical report",
-            "title": "Technical report",
+            "source": "The effects of income on children\u2019s health: Evidence from supplemental security income eligibility under new york state medicaid",
+            "title": "The effects of income on children\u2019s health: Evidence from supplemental security income eligibility under new york state medicaid",
             "type": "report"
         },
         {
@@ -3656,14 +3666,14 @@
                 {
                     "name": {
                         "index": "Krekel, C",
-                        "preferred": "Krekel C"
+                        "preferred": "C Krekel"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Layard, R",
-                        "preferred": "Layard R"
+                        "preferred": "R Layard"
                     },
                     "type": "person"
                 }
@@ -3675,8 +3685,8 @@
                     "Department of Education, UK"
                 ]
             },
-            "source": "Technical report",
-            "title": "Technical report",
+            "source": "A lifetime wellbeing ready reckoner: A feasability study",
+            "title": "A lifetime wellbeing ready reckoner: A feasability study",
             "type": "report"
         },
         {
@@ -3684,7 +3694,7 @@
                 {
                     "name": {
                         "index": "Krieger, N",
-                        "preferred": "Krieger N"
+                        "preferred": "N Krieger"
                     },
                     "type": "person"
                 }
@@ -3705,7 +3715,7 @@
                 {
                     "name": {
                         "index": "Kuehnle, D",
-                        "preferred": "Kuehnle D"
+                        "preferred": "D Kuehnle"
                     },
                     "type": "person"
                 }
@@ -3729,42 +3739,42 @@
                 {
                     "name": {
                         "index": "Lai, ETC",
-                        "preferred": "Lai ETC"
+                        "preferred": "ETC Lai"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Wickham, S",
-                        "preferred": "Wickham S"
+                        "preferred": "S Wickham"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Law, C",
-                        "preferred": "Law C"
+                        "preferred": "C Law"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Whitehead, M",
-                        "preferred": "Whitehead M"
+                        "preferred": "M Whitehead"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Barr, B",
-                        "preferred": "Barr B"
+                        "preferred": "B Barr"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Taylor-Robinson, D",
-                        "preferred": "Taylor-Robinson D"
+                        "preferred": "D Taylor-Robinson"
                     },
                     "type": "person"
                 }
@@ -3787,21 +3797,21 @@
                 {
                     "name": {
                         "index": "Lindqvist, E",
-                        "preferred": "Lindqvist E"
+                        "preferred": "E Lindqvist"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "\u00d6stling, R",
-                        "preferred": "\u00d6stling R"
+                        "preferred": "R \u00d6stling"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Cesarini, D",
-                        "preferred": "Cesarini D"
+                        "preferred": "D Cesarini"
                     },
                     "type": "person"
                 }
@@ -3823,21 +3833,21 @@
                 {
                     "name": {
                         "index": "MacLennan, S",
-                        "preferred": "MacLennan S"
+                        "preferred": "S MacLennan"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Stead, I",
-                        "preferred": "Stead I"
+                        "preferred": "I Stead"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Little, A",
-                        "preferred": "Little A"
+                        "preferred": "A Little"
                     },
                     "type": "person"
                 }
@@ -3849,8 +3859,8 @@
                     "Guidance, Social Impacts Task Force"
                 ]
             },
-            "source": "HM Treasury",
-            "title": "HM Treasury",
+            "source": "Wellbeing guidance for appraisal: Supplementary green book guidance",
+            "title": "Wellbeing guidance for appraisal: Supplementary green book guidance",
             "type": "report"
         },
         {
@@ -3858,91 +3868,91 @@
                 {
                     "name": {
                         "index": "Marmot, M",
-                        "preferred": "Marmot M"
+                        "preferred": "M Marmot"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Allen, J",
-                        "preferred": "Allen J"
+                        "preferred": "J Allen"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Goldblatt, P",
-                        "preferred": "Goldblatt P"
+                        "preferred": "P Goldblatt"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Boyce, T",
-                        "preferred": "Boyce T"
+                        "preferred": "T Boyce"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "McNeish, D",
-                        "preferred": "McNeish D"
+                        "preferred": "D McNeish"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Grady, M",
-                        "preferred": "Grady M"
+                        "preferred": "M Grady"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Strelitz, J",
-                        "preferred": "Strelitz J"
+                        "preferred": "J Strelitz"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Geddes, I",
-                        "preferred": "Geddes I"
+                        "preferred": "I Geddes"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Friel, S",
-                        "preferred": "Friel S"
+                        "preferred": "S Friel"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Porritt, F",
-                        "preferred": "Porritt F"
+                        "preferred": "F Porritt"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Reinertsen, E",
-                        "preferred": "Reinertsen E"
+                        "preferred": "E Reinertsen"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Bell, R",
-                        "preferred": "Bell R"
+                        "preferred": "R Bell"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Allen, M",
-                        "preferred": "Allen M"
+                        "preferred": "M Allen"
                     },
                     "type": "person"
                 }
@@ -3954,8 +3964,8 @@
                     "Institute of Health Equity"
                 ]
             },
-            "source": "Technical report",
-            "title": "Technical report",
+            "source": "Fair society, healthy lives: The marmot review. strategic review of health inequalities in england post-2010",
+            "title": "Fair society, healthy lives: The marmot review. strategic review of health inequalities in england post-2010",
             "type": "report"
         },
         {
@@ -3964,14 +3974,14 @@
                 {
                     "name": {
                         "index": "Milligan, K",
-                        "preferred": "Milligan K"
+                        "preferred": "K Milligan"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Stabile, M",
-                        "preferred": "Stabile M"
+                        "preferred": "M Stabile"
                     },
                     "type": "person"
                 }
@@ -3994,7 +4004,7 @@
                 {
                     "name": {
                         "index": "Milne, BJ",
-                        "preferred": "Milne BJ"
+                        "preferred": "BJ Milne"
                     },
                     "type": "person"
                 }
@@ -4016,37 +4026,52 @@
                 {
                     "name": {
                         "index": "Milne, BJ",
-                        "preferred": "Milne BJ"
+                        "preferred": "BJ Milne"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Li, E",
-                        "preferred": "Li E"
+                        "preferred": "E Li"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Chang, K",
-                        "preferred": "Chang K"
+                        "preferred": "K Chang"
                     },
                     "type": "person"
                 }
             ],
             "date": "2024",
-            "details": "Technical report, Auckland, New Zealand, COMPASS Research Centre, University of Auckland",
             "id": "bib62",
-            "title": "Technical report, Auckland, New Zealand, COMPASS Research Centre, University of Auckland",
-            "type": "unknown"
+            "publisher": {
+                "address": {
+                    "components": {
+                        "locality": [
+                            "Auckland, New Zealand"
+                        ]
+                    },
+                    "formatted": [
+                        "Auckland, New Zealand"
+                    ]
+                },
+                "name": [
+                    "COMPASS Research Centre, University of Auckland"
+                ]
+            },
+            "source": "Better Start Model Brief",
+            "title": "Better Start Model Brief",
+            "type": "report"
         },
         {
             "authors": [
                 {
                     "name": {
                         "index": "O\u2019Donnell, O",
-                        "preferred": "O\u2019Donnell O"
+                        "preferred": "O O\u2019Donnell"
                     },
                     "type": "person"
                 }
@@ -4063,7 +4088,7 @@
                 {
                     "name": {
                         "index": "Page, ME",
-                        "preferred": "Page ME"
+                        "preferred": "ME Page"
                     },
                     "type": "person"
                 }
@@ -4086,210 +4111,210 @@
                 {
                     "name": {
                         "index": "Patton, GC",
-                        "preferred": "Patton GC"
+                        "preferred": "GC Patton"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Sawyer, SM",
-                        "preferred": "Sawyer SM"
+                        "preferred": "SM Sawyer"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Santelli, JS",
-                        "preferred": "Santelli JS"
+                        "preferred": "JS Santelli"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Ross, DA",
-                        "preferred": "Ross DA"
+                        "preferred": "DA Ross"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Afifi, R",
-                        "preferred": "Afifi R"
+                        "preferred": "R Afifi"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Allen, NB",
-                        "preferred": "Allen NB"
+                        "preferred": "NB Allen"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Arora, M",
-                        "preferred": "Arora M"
+                        "preferred": "M Arora"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Azzopardi, P",
-                        "preferred": "Azzopardi P"
+                        "preferred": "P Azzopardi"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Baldwin, W",
-                        "preferred": "Baldwin W"
+                        "preferred": "W Baldwin"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Bonell, C",
-                        "preferred": "Bonell C"
+                        "preferred": "C Bonell"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Kakuma, R",
-                        "preferred": "Kakuma R"
+                        "preferred": "R Kakuma"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Kennedy, E",
-                        "preferred": "Kennedy E"
+                        "preferred": "E Kennedy"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Mahon, J",
-                        "preferred": "Mahon J"
+                        "preferred": "J Mahon"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "McGovern, T",
-                        "preferred": "McGovern T"
+                        "preferred": "T McGovern"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Mokdad, AH",
-                        "preferred": "Mokdad AH"
+                        "preferred": "AH Mokdad"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Patel, V",
-                        "preferred": "Patel V"
+                        "preferred": "V Patel"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Petroni, S",
-                        "preferred": "Petroni S"
+                        "preferred": "S Petroni"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Reavley, N",
-                        "preferred": "Reavley N"
+                        "preferred": "N Reavley"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Taiwo, K",
-                        "preferred": "Taiwo K"
+                        "preferred": "K Taiwo"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Waldfogel, J",
-                        "preferred": "Waldfogel J"
+                        "preferred": "J Waldfogel"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Wickremarathne, D",
-                        "preferred": "Wickremarathne D"
+                        "preferred": "D Wickremarathne"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Barroso, C",
-                        "preferred": "Barroso C"
+                        "preferred": "C Barroso"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Bhutta, Z",
-                        "preferred": "Bhutta Z"
+                        "preferred": "Z Bhutta"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Fatusi, AO",
-                        "preferred": "Fatusi AO"
+                        "preferred": "AO Fatusi"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Mattoo, A",
-                        "preferred": "Mattoo A"
+                        "preferred": "A Mattoo"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Diers, J",
-                        "preferred": "Diers J"
+                        "preferred": "J Diers"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Fang, J",
-                        "preferred": "Fang J"
+                        "preferred": "J Fang"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Ferguson, J",
-                        "preferred": "Ferguson J"
+                        "preferred": "J Ferguson"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Ssewamala, F",
-                        "preferred": "Ssewamala F"
+                        "preferred": "F Ssewamala"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Viner, RM",
-                        "preferred": "Viner RM"
+                        "preferred": "RM Viner"
                     },
                     "type": "person"
                 }
@@ -4311,7 +4336,7 @@
                 {
                     "name": {
                         "index": "Pearl, J",
-                        "preferred": "Pearl J"
+                        "preferred": "J Pearl"
                     },
                     "type": "person"
                 }
@@ -4332,35 +4357,35 @@
                 {
                     "name": {
                         "index": "Ploubidis, GB",
-                        "preferred": "Ploubidis GB"
+                        "preferred": "GB Ploubidis"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Batty, GD",
-                        "preferred": "Batty GD"
+                        "preferred": "GD Batty"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Patalay, P",
-                        "preferred": "Patalay P"
+                        "preferred": "P Patalay"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Bann, D",
-                        "preferred": "Bann D"
+                        "preferred": "D Bann"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Goodman, A",
-                        "preferred": "Goodman A"
+                        "preferred": "A Goodman"
                     },
                     "type": "person"
                 }
@@ -4383,14 +4408,14 @@
                 {
                     "name": {
                         "index": "Reinhold, S",
-                        "preferred": "Reinhold S"
+                        "preferred": "S Reinhold"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "J\u00fcrges, H",
-                        "preferred": "J\u00fcrges H"
+                        "preferred": "H J\u00fcrges"
                     },
                     "type": "person"
                 }
@@ -4413,21 +4438,21 @@
                 {
                     "name": {
                         "index": "Skarda, I",
-                        "preferred": "Skarda I"
+                        "preferred": "I Skarda"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Asaria, M",
-                        "preferred": "Asaria M"
+                        "preferred": "M Asaria"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Cookson, R",
-                        "preferred": "Cookson R"
+                        "preferred": "R Cookson"
                     },
                     "type": "person"
                 }
@@ -4450,21 +4475,21 @@
                 {
                     "name": {
                         "index": "Skarda, I",
-                        "preferred": "Skarda I"
+                        "preferred": "I Skarda"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Asaria, M",
-                        "preferred": "Asaria M"
+                        "preferred": "M Asaria"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Cookson, R",
-                        "preferred": "Cookson R"
+                        "preferred": "R Cookson"
                     },
                     "type": "person"
                 }
@@ -4483,35 +4508,35 @@
                 {
                     "name": {
                         "index": "Squires, H",
-                        "preferred": "Squires H"
+                        "preferred": "H Squires"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Chilcott, J",
-                        "preferred": "Chilcott J"
+                        "preferred": "J Chilcott"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Akehurst, R",
-                        "preferred": "Akehurst R"
+                        "preferred": "R Akehurst"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Burr, J",
-                        "preferred": "Burr J"
+                        "preferred": "J Burr"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Kelly, MP",
-                        "preferred": "Kelly MP"
+                        "preferred": "MP Kelly"
                     },
                     "type": "person"
                 }
@@ -4533,14 +4558,14 @@
                 {
                     "name": {
                         "index": "Stevenson, B",
-                        "preferred": "Stevenson B"
+                        "preferred": "B Stevenson"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Wolfers, J",
-                        "preferred": "Wolfers J"
+                        "preferred": "J Wolfers"
                     },
                     "type": "person"
                 }
@@ -4552,8 +4577,8 @@
                     "National Bureau of Economic Research"
                 ]
             },
-            "source": "Technical report",
-            "title": "Technical report",
+            "source": "Economic growth and subjective well-being: Reassessing the easterlin paradox",
+            "title": "Economic growth and subjective well-being: Reassessing the easterlin paradox",
             "type": "report"
         },
         {
@@ -4562,91 +4587,91 @@
                 {
                     "name": {
                         "index": "Tennant, PWG",
-                        "preferred": "Tennant PWG"
+                        "preferred": "PWG Tennant"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Murray, EJ",
-                        "preferred": "Murray EJ"
+                        "preferred": "EJ Murray"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Arnold, KF",
-                        "preferred": "Arnold KF"
+                        "preferred": "KF Arnold"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Berrie, L",
-                        "preferred": "Berrie L"
+                        "preferred": "L Berrie"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Fox, MP",
-                        "preferred": "Fox MP"
+                        "preferred": "MP Fox"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Gadd, SC",
-                        "preferred": "Gadd SC"
+                        "preferred": "SC Gadd"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Harrison, WJ",
-                        "preferred": "Harrison WJ"
+                        "preferred": "WJ Harrison"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Keeble, C",
-                        "preferred": "Keeble C"
+                        "preferred": "C Keeble"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Ranker, LR",
-                        "preferred": "Ranker LR"
+                        "preferred": "LR Ranker"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Textor, J",
-                        "preferred": "Textor J"
+                        "preferred": "J Textor"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Tomova, GD",
-                        "preferred": "Tomova GD"
+                        "preferred": "GD Tomova"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Gilthorpe, MS",
-                        "preferred": "Gilthorpe MS"
+                        "preferred": "MS Gilthorpe"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Ellison, GTH",
-                        "preferred": "Ellison GTH"
+                        "preferred": "GTH Ellison"
                     },
                     "type": "person"
                 }
@@ -4669,49 +4694,49 @@
                 {
                     "name": {
                         "index": "Villadsen, A",
-                        "preferred": "Villadsen A"
+                        "preferred": "A Villadsen"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Asaria, M",
-                        "preferred": "Asaria M"
+                        "preferred": "M Asaria"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Skarda, I",
-                        "preferred": "Skarda I"
+                        "preferred": "I Skarda"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Ploubidis, GB",
-                        "preferred": "Ploubidis GB"
+                        "preferred": "GB Ploubidis"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Williams, MM",
-                        "preferred": "Williams MM"
+                        "preferred": "MM Williams"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Brunner, EJ",
-                        "preferred": "Brunner EJ"
+                        "preferred": "EJ Brunner"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Cookson, R",
-                        "preferred": "Cookson R"
+                        "preferred": "R Cookson"
                     },
                     "type": "person"
                 }
@@ -4734,7 +4759,7 @@
                 {
                     "name": {
                         "index": "Votruba-Drzal, E",
-                        "preferred": "Votruba-Drzal E"
+                        "preferred": "E Votruba-Drzal"
                     },
                     "type": "person"
                 }
@@ -4753,7 +4778,7 @@
                 {
                     "name": {
                         "index": "Votruba-Drzal, E",
-                        "preferred": "Votruba-Drzal E"
+                        "preferred": "E Votruba-Drzal"
                     },
                     "type": "person"
                 }
@@ -4776,49 +4801,49 @@
                 {
                     "name": {
                         "index": "Wagner, C",
-                        "preferred": "Wagner C"
+                        "preferred": "C Wagner"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Carmeli, C",
-                        "preferred": "Carmeli C"
+                        "preferred": "C Carmeli"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Jackisch, J",
-                        "preferred": "Jackisch J"
+                        "preferred": "J Jackisch"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Kivim\u00e4ki, M",
-                        "preferred": "Kivim\u00e4ki M"
+                        "preferred": "M Kivim\u00e4ki"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "van der Linden, BWA",
-                        "preferred": "van der Linden BWA"
+                        "preferred": "BWA van der Linden"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Cullati, S",
-                        "preferred": "Cullati S"
+                        "preferred": "S Cullati"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Chiolero, A",
-                        "preferred": "Chiolero A"
+                        "preferred": "A Chiolero"
                     },
                     "type": "person"
                 }
@@ -4841,63 +4866,63 @@
                 {
                     "name": {
                         "index": "Wang, B",
-                        "preferred": "Wang B"
+                        "preferred": "B Wang"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Baldwin, JR",
-                        "preferred": "Baldwin JR"
+                        "preferred": "JR Baldwin"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Schoeler, T",
-                        "preferred": "Schoeler T"
+                        "preferred": "T Schoeler"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Cheesman, R",
-                        "preferred": "Cheesman R"
+                        "preferred": "R Cheesman"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Barkhuizen, W",
-                        "preferred": "Barkhuizen W"
+                        "preferred": "W Barkhuizen"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Dudbridge, F",
-                        "preferred": "Dudbridge F"
+                        "preferred": "F Dudbridge"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Bann, D",
-                        "preferred": "Bann D"
+                        "preferred": "D Bann"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Morris, TT",
-                        "preferred": "Morris TT"
+                        "preferred": "TT Morris"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Pingault, J-B",
-                        "preferred": "Pingault J-B"
+                        "preferred": "J-B Pingault"
                     },
                     "type": "person"
                 }
@@ -4920,14 +4945,14 @@
                 {
                     "name": {
                         "index": "Zachrisson, HD",
-                        "preferred": "Zachrisson HD"
+                        "preferred": "HD Zachrisson"
                     },
                     "type": "person"
                 },
                 {
                     "name": {
                         "index": "Dearing, E",
-                        "preferred": "Dearing E"
+                        "preferred": "E Dearing"
                     },
                     "type": "person"
                 }
