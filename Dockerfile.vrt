@@ -1,6 +1,6 @@
 # Pinned browser + OS so screenshots render identically on any host.
 # Keep the tag in step with @playwright/test in package.json.
-FROM mcr.microsoft.com/playwright:v1.64.0-noble
+FROM mcr.microsoft.com/playwright:v1.65.2-noble
 WORKDIR /work
 RUN npm install -g pnpm@12.11.2
 COPY --chmod=644 package.json pnpm-lock.yaml pnpm-workspace.yaml ./
