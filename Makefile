@@ -47,7 +47,9 @@ VRT_IMAGE := ijm-vrt
 VRT_PORT := 4322
 
 .vrt-image: Dockerfile.vrt package.json pnpm-lock.yaml pnpm-workspace.yaml
-	docker build -f Dockerfile.vrt -t $(VRT_IMAGE) .
+	docker build -f Dockerfile.vrt \
+		--build-arg PLAYWRIGHT_VERSION="$$(node -p "require('./package.json').devDependencies['@playwright/test']")" \
+		-t $(VRT_IMAGE) .
 	@touch .vrt-image
 
 VRT_RUN = docker run --rm -i --init --ipc=host \
