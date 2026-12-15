@@ -1,0 +1,2313 @@
+{
+    "status": "vor",
+    "id": "00346",
+    "version": 1,
+    "type": "research-article",
+    "doi": "10.34196/ijm.00346",
+    "authorLine": "Wilko Oltmanns et al.",
+    "title": "Introducing Retirees into Discrete Labor Choice Models \u2013 the Case of Germany",
+    "published": "2026-10-29T00:00:00Z",
+    "versionDate": "2026-10-29T00:00:00Z",
+    "statusDate": "2026-10-29T00:00:00Z",
+    "volume": 19,
+    "issue": 3,
+    "fpage": 36,
+    "lpage": 56,
+    "elocationId": "36-56",
+    "pdf": "http://web:8082/00346/ijm-00346.pdf",
+    "subjects": [
+        {
+            "id": "methodology",
+            "name": "Methodology"
+        }
+    ],
+    "abstract": {
+        "content": [
+            {
+                "text": "Demographic change is increasing pressure on labor markets and pay-as-you-go pension systems in advanced economies. As a result, policymakers increasingly promote employment at older ages through financial and institutional incentives, including tax advantages for working beyond the statutory retirement age. This paper examines whether existing behavioral microsimulation models are capable of realistically assessing such reforms. Using Germany as a case study, it analyzes whether available microdata and modeling frameworks allow for an explicit representation of labor supply decisions during retirement. The paper discusses both the limitations and the potential of extending established microsimulation approaches and contributes to the methodological foundation for evaluating policies aimed at increasing labor force participation among pensioners.",
+                "type": "paragraph"
+            }
+        ]
+    },
+    "copyright": {
+        "license": "CC-BY-4.0",
+        "holder": "Oltmanns, Rebaudo, St\u00f6whaseTeuber ",
+        "statement": "This article is distributed under the terms of the <a href=\"http://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution License</a>, which permits unrestricted use and redistribution provided that the original author and source are credited."
+    },
+    "authors": [
+        {
+            "affiliations": [
+                {
+                    "address": {
+                        "components": {
+                            "country": "Germany",
+                            "locality": [
+                                "Sankt Augustin"
+                            ]
+                        },
+                        "formatted": [
+                            "Sankt Augustin",
+                            "Germany"
+                        ]
+                    },
+                    "name": [
+                        "University of Freiburg, Freiburg, Germany and Fraunhofer Institute for Applied Information Technology FIT"
+                    ]
+                }
+            ],
+            "competingInterests": "No competing interests reported.",
+            "name": {
+                "index": "Oltmanns, Wilko",
+                "preferred": "Wilko Oltmanns"
+            },
+            "orcid": "0009-0004-7662-6162",
+            "type": "person"
+        },
+        {
+            "affiliations": [
+                {
+                    "address": {
+                        "components": {
+                            "country": "Germany",
+                            "locality": [
+                                "Sankt Augustin"
+                            ]
+                        },
+                        "formatted": [
+                            "Sankt Augustin",
+                            "Germany"
+                        ]
+                    },
+                    "name": [
+                        "University of Freiburg, Freiburg, Germany and Fraunhofer Institute for Applied Information Technology FIT"
+                    ]
+                }
+            ],
+            "competingInterests": "No competing interests reported.",
+            "name": {
+                "index": "Rebaudo, Mara",
+                "preferred": "Mara Rebaudo"
+            },
+            "orcid": "0000-0002-2161-8841",
+            "type": "person"
+        },
+        {
+            "affiliations": [
+                {
+                    "address": {
+                        "components": {
+                            "country": "Germany",
+                            "locality": [
+                                "Sankt Augustin"
+                            ]
+                        },
+                        "formatted": [
+                            "Sankt Augustin",
+                            "Germany"
+                        ]
+                    },
+                    "name": [
+                        "Fraunhofer Institute for Applied Information Technology FIT"
+                    ]
+                }
+            ],
+            "competingInterests": "No competing interests reported.",
+            "emailAddresses": [
+                "sven.stoewhase@fit.fraunhofer.de"
+            ],
+            "name": {
+                "index": "St\u00f6whase, Sven",
+                "preferred": "Sven St\u00f6whase"
+            },
+            "orcid": "0000-0002-0072-2797",
+            "type": "person"
+        },
+        {
+            "affiliations": [
+                {
+                    "address": {
+                        "components": {
+                            "country": "Germany",
+                            "locality": [
+                                "Sankt Augustin"
+                            ]
+                        },
+                        "formatted": [
+                            "Sankt Augustin",
+                            "Germany"
+                        ]
+                    },
+                    "name": [
+                        "Fraunhofer Institute for Applied Information Technology FIT"
+                    ]
+                }
+            ],
+            "competingInterests": "No competing interests reported.",
+            "name": {
+                "index": "Teuber, Martin",
+                "preferred": "Martin Teuber"
+            },
+            "type": "person"
+        }
+    ],
+    "funding": {
+        "statement": "This article draws extensively on a feasibility study entitled \u201cMethodological Development for the Simulation of Labor Supply Effects among Pensioners,\u201d funded by the Research Network on Old-Age Security (Forschungsnetzwerk Alterssicherung, FNA) of the German Pension Insurance; the authors gratefully acknowledge the financial support provided through this funding."
+    },
+    "disclosure": {
+        "content": [
+            {
+                "text": "During the preparation of this work, the authors used AI-assisted tools (Claude Opus 4.6, accessed via the Fraunhofer-internal platform FhGenie) to improve readability and language in the article. After using these tools, all AI-generated outputs were critically reviewed and edited. The authors take full responsibility for the content of the publication.",
+                "type": "paragraph"
+            }
+        ],
+        "title": "Use of generative AI and AI-assisted technologies"
+    },
+    "dataSets": {
+        "availability": [
+            {
+                "text": "The analysis of the paper is based on the German Socio-Economic Panel (SOEP, v38, survey year 2020), provided by the German Institute for Economic Research (DIW Berlin). The authors are not permitted to share the data. Access is available to researchers upon application to the SOEP. The microsimulation model is proprietary, with executable not available. The authors commit to preserving all data and code for a period of no less than five years following publication of the manuscript, and to providing reasonable assistance to requests for clarification and replication. The model uses Stata 17.0 and Visual Studio Code 1.129.",
+                "type": "paragraph"
+            }
+        ]
+    },
+    "keywords": [
+        "post-retirement employment",
+        "microsimulation",
+        "behavioral modeling",
+        "Germany"
+    ],
+    "body": [
+        {
+            "content": [
+                {
+                    "text": "Demographic change poses profound challenges to labor markets across advanced economies. Population ageing, driven by the retirement of large birth cohorts and rising life expectancy, is increasing pressure on public social security systems, most notably pay-as-you-go pension schemes, and is simultaneously exacerbating labor shortages in many countries. These developments have intensified the policy debate on how to extend working lives and increase labor force participation at older ages (<a href=\"#bib31\">OECD, 2019</a>). Germany represents a particularly illustrative case of these broader trends, given its pronounced demographic shift and its institutional reliance on statutory pension insurance (<a href=\"#bib17\">Deschermeier and Sch\u00e4fer, 2024</a>).",
+                    "type": "paragraph"
+                },
+                {
+                    "text": "Against this background, promoting labor force participation among individuals close to or beyond the statutory retirement age has gained increasing importance. From a macroeconomic perspective, higher employment rates at older ages can contribute both to stabilizing pension finances and to alleviating shortages of skilled labor in key sectors of the economy, an issue that is shared by many industrialized countries (<a href=\"#bib39\">Wise, 2017</a>; <a href=\"#bib14\">Coile, 2024</a>).",
+                    "type": "paragraph"
+                },
+                {
+                    "text": "It can therefore be expected that policymakers in many countries will continue to propose reforms aimed at creating incentives for older individuals to remain in employment longer or to re-enter the labor market after retirement. These reforms typically combine financial incentives, such as tax relief or earnings exemptions, with institutional changes that allow for more flexible transitions between work and retirement. In recent years, several countries have introduced or expanded policy instruments that facilitate partial retirement, tax-privileged additional earnings, or voluntary continued employment beyond statutory retirement age (<a href=\"#bib31\">OECD, 2019</a>).",
+                    "type": "paragraph"
+                },
+                {
+                    "text": "In the German policy debate, one prominent example of such an approach is the \u201cactive pension\u201d scheme (Aktivrente) recently introduced in 2026. This policy allows employed pensioners to earn additional income up to a specified monthly threshold without being subject to income taxation, thereby increasing the net return to continued employment after reaching the statutory retirement age.<a href=\"#fn1\"><sup>1</sup></a> Comparable instruments, such as earnings disregards, tax exemptions, or reduced social security contributions for working pensioners, exist or are under discussion in several other countries (<a href=\"#bib32\">OECD, 2025</a>). While the intended goal of these measures is to encourage voluntary labor supply at older ages, their actual quantitative effects on employment and public finances remain uncertain. For Germany, <a href=\"#bib8\">Br\u00fcll et al. (2024)</a> provide simulation-based estimates suggesting that such a reform could increase labor supply by approximately 5,000 to 15,000 additional workers, although these figures are subject to considerable uncertainty.<a href=\"#fn2\"><sup>2</sup></a>",
+                    "type": "paragraph"
+                },
+                {
+                    "text": "This shift in pension and labor market policy, from a rigid separation between working life and retirement toward more flexible and individually configurable employment trajectories in old age, poses new challenges not only for policymakers but also for economic research. In particular, there is a growing need to adapt and extend existing analytical tools to realistically assess the behavioral and macroeconomic effects of novel policy measures aimed at older workers and pensioners.",
+                    "type": "paragraph"
+                },
+                {
+                    "text": "Traditional models in pension economics typically conceptualize retirement as a discrete and absorbing state, in which labor force participation ends entirely upon retirement (<a href=\"#bib29\">Lumsdaine and Mitchell, 1999</a>). As employment and retirement increasingly overlap in practice,<a href=\"#fn3\"><sup>3</sup></a> such binary frameworks are no longer sufficient. Economic models must be adapted or newly designed to capture intermediate and hybrid states, such as partial pensions, tax-privileged additional earnings, or voluntary continued employment beyond retirement age.",
+                    "type": "paragraph"
+                },
+                {
+                    "text": "Moreover, the evaluation of reform proposals in this field requires the explicit integration of behavioral responses that shape actual labor supply decisions at older ages. To design and assess targeted policy instruments, such as differentiated earnings thresholds, tax allowances, or contribution rules, microeconometric simulation models that incorporate individual labor supply behavior are essential. These models must be capable of predicting not only individual responses but also their aggregated effects on tax revenues, pension systems, and labor markets.",
+                    "type": "paragraph"
+                },
+                {
+                    "text": "Germany offers a particularly suitable institutional and data environment to explore these methodological challenges. A number of established microsimulation-based tax\u2013transfer models exist that, in principle, allow for detailed analyses of fiscal and distributional effects of pension and labor market reforms. These models provide comprehensive representations of tax systems, social security contributions, and transfer payments at the individual level and are widely used for policy evaluation (<a href=\"#bib5\">Bl\u00f6mer and Peichl, 2020</a>; <a href=\"#bib9\">Buhlmann et al., 2022</a>; <a href=\"#bib35\">Steiner et al., 2012</a>). In addition to calculating taxes and transfers, these models increasingly incorporate behavioral components, commonly implemented through discrete choice frameworks in which individuals choose between alternative working-time categories.",
+                    "type": "paragraph"
+                },
+                {
+                    "text": "However, older workers and pensioners are often excluded conceptually from these behavioral microsimulation models. Most existing frameworks are designed for the core working-age population and focus on employment adjustments up to statutory retirement age. As a result, employment during retirement, whether voluntary, partial, or temporary, is typically not modeled as an explicit behavioral option.",
+                    "type": "paragraph"
+                },
+                {
+                    "text": "In light of changing employment biographies and policy initiatives aimed at extending working lives, this limitation has become increasingly problematic. A methodological extension of existing microsimulation models that explicitly accounts for labor supply decisions at older ages, through differentiated transition scenarios, earnings rules, or tax allowances, is therefore required to reliably assess the effects of such reforms.",
+                    "type": "paragraph"
+                },
+                {
+                    "text": "The present paper addresses this methodological challenge using Germany as a case study. It examines to what extent microsimulation approaches with behavioral adjustments can be further developed to analyze policy measures that create labor supply incentives for pensioners. Although the analysis is embedded in the German context, its methodological insights might be transferable to other countries where established microsimulation frameworks and sufficient data exist. The paper identifies and discusses both the limits and the potential of extending existing modeling frameworks. The remainder of the paper is structured as follows. Section 2 reviews the relevant literature. Section 3 constitutes the core of the analysis and investigates whether available German microdata provide a sufficient basis for simulating labor supply behavior at older ages. This section presents descriptive evidence on employment in later life, defines appropriate working-time categories, and derives a utility function tailored to older workers. To address a potential selection bias arising from the endogeneity of retirement entry, we follow <a href=\"#bib16\">Dagsvik (2000)</a> and apply a selection correction procedure. Based on this framework, the study assesses whether simulated behavioral responses to stylized reform measures are consistent with theoretical expectations. Section 4 presents sensitivity tests and Section 5 concludes with a summary and outlook.",
+                    "type": "paragraph"
+                }
+            ],
+            "id": "s1",
+            "title": "1. Introduction",
+            "type": "section"
+        },
+        {
+            "content": [
+                {
+                    "content": [
+                        {
+                            "text": "The standard methodology for ex ante evaluation of reform proposals is microsimulation. Microsimulation models allow for the calculation of taxes and transfers both under the status quo and under reform scenarios. This enables the computation of net incomes, taxes, social security contributions, and eligibility for transfers such as basic income support, child benefits, or housing allowances at the individual and household level. Comprehensive simulations of revenue and distributional effects of changes in the tax or transfer system are thus possible.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "In addition to calculating taxes, social security contributions, and transfers, microsimulation models can be augmented with endogenous behavioral adjustments. This is typically implemented using a discrete choice approach, in which individuals choose between different discrete working-time categories (e.g., non-employment, part-time, full-time). Central to this approach is an assumed trade-off in the individual utility function between work and leisure.<a href=\"#fn4\"><sup>4</sup></a> For each possible working-time category, net income and transfers are calculated in a first step. In a second step, preference parameters for the trade-off between income and leisure are derived based on the decisions observed under the status quo. Holding these preference parameters constant allows labor supply adjustments following a reform to be simulated. This approach to estimating behavioral effects is now considered state of the art and is used by many major research institutes around the world (<a href=\"#bib21\">Giles and McCrae, 1995</a>; <a href=\"#bib15\">Creedy and Kalb, 2005</a>; <a href=\"#bib27\">Labeaga et al., 2008</a>; <a href=\"#bib37\">Sutherland and Figari, 2013</a>) as well as in Germany (see, e.g. <a href=\"#bib5\">Bl\u00f6mer and Peichl, 2020</a>; <a href=\"#bib9\">Buhlmann et al., 2022</a>; <a href=\"#bib35\">Steiner et al., 2012</a>). Most simulation models for Germany are based on data from the SOEP, a representative household survey in Germany that has interviewed approximately 30,000 individuals annually since 1984 (<a href=\"#bib22\">Goebel et al., 2023</a>).",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "In standard applications of this type of model, only individuals whose labor supply is assumed to be \u201cflexible\u201d are considered. This is typically defined as individuals aged between 18 years and 64/65 years who are not receiving a pension, not on parental leave or in education, and often subject to additional restrictions such as not being self-employed or severely disabled (see, e.g. <a href=\"#bib5\">Bl\u00f6mer and Peichl, 2020</a>; <a href=\"#bib9\">Buhlmann et al., 2022</a>; <a href=\"#bib35\">Steiner et al., 2012</a>). Consequently, in its standard version, this type of model is not suitable for simulating labor supply adjustments among pensioners.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "s2-1",
+                    "title": "2.1. Microsimulation models with endogenous labor supply decisions",
+                    "type": "section"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "Employment during retirement has only gained greater attention in recent years, which is why the existing literature on this topic is still relatively limited. <a href=\"#bib34\">Romeu Gordo et al. (2022)</a> and <a href=\"#bib28\">Lorenz and Zwick (2021)</a> examine the factors influencing labor force participation among pensioners. Such retrospective analyses provide valuable insights into pensioners\u2019 decision-making processes. However, they do not allow simulation of how labor supply decisions might change if work incentives, such as those created by the introduction of an active pension, were altered.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "<a href=\"#bib8\">Br\u00fcll et al. (2024)</a> analyze the employment effects of the \u201cactive pension\u201d in Germany but rely on rough estimates based on labor supply elasticities that were not originally derived for the group of pensioners. As a result, there is no simulation of behavioral responses at the individual level, and the findings should be regarded as approximate estimates only.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "To our knowledge, there is no research that endogenously simulates the working-time decisions of pensioners (e.g., using a discrete choice approach). This may be due to the fact that labor supply decisions of individuals above the statutory retirement age have only recently become a focus of policy reforms.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "Another strand of the literature focuses on retirement entry decisions, i.e., the decision of whether to continue working or transition from employment into old-age retirement (<a href=\"#bib6\">Blundell et al., 2016</a>; <a href=\"#bib36\">Stiemke and Hess, 2022</a>). These analyses often rely on dynamic microsimulation, in which individuals make decisions in each time period (e.g., annually), incorporating parameters such as survival probabilities. Examples include <a href=\"#bib23\">Haan and Tolan (2019)</a>, who analyze transitions into partial retirement, and <a href=\"#bib30\">Manoli et al. (2015)</a>, who study retirement entry. While dynamic models are well suited to analyzing the timing of decisions over longer periods, their complexity often necessitates simplifications elsewhere. This may explain why they have not been used to analyze labor supply decisions of individuals who are already retired.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "In summary, there is currently no adequate methodology for simulating pensioners\u2019 working-time decisions in detail. The following sections therefore examine to what extent the discrete choice methodology can be transferred to the group of pensioners.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "s2-2",
+                    "title": "2.2. Labor supply decisions of pensioners",
+                    "type": "section"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "The standard methodology for simulating labor supply effects is the discrete choice approach implemented within a microsimulation model (see, e.g., <a href=\"#bib2\">Aaberge et al., 1995</a> and <a href=\"#bib38\">van Soest, 1995</a>). This approach assumes that individuals choose among a finite number of discrete working-time categories. The methodology consists of two main steps. First, the model simulates the available net incomes for all individuals in the dataset across a set of hypothetical working-time categories. For each category, the corresponding taxes, social security contributions, and social transfers are calculated. This simulation is necessary because not only the actually chosen working time is relevant, but also the feasible alternatives that individuals could select.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "In a second step, preference parameters are estimated based on the working-time decisions observed under the status quo. These parameters capture the individual trade-off between income and leisure, where leisure comprises all time not devoted to paid employment. The model allows preferences for income and leisure to vary by sociodemographic characteristics such as gender, age, or region. Holding the estimated preference parameters constant, reforms to the tax and transfer system can subsequently be simulated, and the resulting behavioral responses can be derived.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "The empirical basis of most of the models employed within the German context is the German Socio-Economic Panel (SOEP), a representative annual household survey conducted since 1984 with approximately 30,000 respondents in Germany (<a href=\"#bib22\">Goebel et al., 2023</a>). The SOEP meets the high requirements of this methodology, as it provides both detailed information on working hours and rich individual - and household-level characteristics required to calculate taxes, contributions, and transfers. The present analysis uses data from the 2020 survey wave. Income information refers to the previous year (2019) and is therefore not affected by the COVID-19 pandemic. Although the model generally allows for the projection of incomes into future years, such extrapolations are not applied in the methodological feasibility tests conducted here.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "To simulate net incomes for all relevant working-time categories, static microsimulation models are employed. Income information observed in the SOEP cannot be used directly, as it reflects only the actually realized working time. Hypothetical gross labor incomes are therefore calculated for each individual by multiplying the individual gross hourly wage by different hypothetical weekly working hours. For non-employed individuals, for whom no hourly wage is observed, potential wages are typically estimated using a <a href=\"#bib25\">Heckman (1979)</a> selection correction model. Household net income is then derived from individual gross labor income by additionally accounting for other income components such as pension income, capital income, and income from renting and leasing.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "Working-time choice is modeled as the outcome of a utility maximization problem: individuals or couples choose the working-time category that yields the highest utility. Utility arises from a trade-off between income and leisure. An increase in working time is associated with higher income but simultaneously with reduced leisure. The chosen working-time category therefore depends on individuals\u2019 relative preferences for income and leisure. The preference parameters for these two dimensions can be estimated based on the observed status quo decisions. Holding these parameters constant then allows the behavioral response to policy reforms to be simulated.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "s2-3",
+                    "title": "2.3. Standard discrete-choice methodology",
+                    "type": "section"
+                }
+            ],
+            "id": "s2",
+            "title": "2. State of Research",
+            "type": "section"
+        },
+        {
+            "content": [
+                {
+                    "text": "Transferring this standard methodology to the group of pensioners requires three key steps. The first step concerns an assessment of the data requirements. This involves defining the group for which behavioral responses are to be estimated. While the standard approach typically considers only working-age individuals without pension receipt as having \u201cflexible\u201d labor supply, this definition must be adapted to the research question examined here. The next step is the definition of the choice categories, for which sample size considerations are also relevant. Once the data requirements have been assessed and found to be adequate, the utility function can be specified. Different model specifications must be compared in order to identify which explanatory variables are relevant for pensioners, a group that is expected to differ from the standard population of individuals aged 18 to 65. Based on the estimation of the utility function and the derived preference parameters, reform scenarios can then be simulated and behavioral responses quantified. For the purpose of model validation within this feasibility study, hypothetical reform scenarios are used to assess whether the model yields plausible results. We carry out these steps using a proprietary discrete choice model developed at the Fraunhofer Institute for Applied Information Technology, which is frequently employed for policy consulting in Germany.<a href=\"#fn5\"><sup>5</sup></a>",
+                    "type": "paragraph"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "As a first step, it is necessary to define the group of pension recipients relevant for the analysis. The sample is initially restricted to individuals receiving a statutory pension. In order to obtain a relatively homogeneous group of pensioners, and following <a href=\"#bib8\">Br\u00fcll et al. (2024)</a> as well as <a href=\"#bib3\">Bach et al. (2025)</a>, the sample is further restricted to individuals aged 66 and older. In addition, an upper age limit of 76 years is imposed, as individuals at very advanced ages are not expected to respond strongly to labor supply incentives. In the 2020 wave of the SOEP, this group is comprised of 2,967 (unweighted) observations. Among these, 524 individuals report positive labor income: 365 receive income from dependent employment and 172 from self-employment.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "There are several examples in the literature demonstrating that the discrete choice methodology can be successfully applied to relatively small subgroups, such as mothers with young children (<a href=\"#bib24\">Haan and Wrohlich, 2011</a>), informal caregivers (<a href=\"#bib19\">Geyer and Korfhage, 2015</a>; <a href=\"#bib33\">Rebaudo et al., 2025</a>), or single parents (<a href=\"#bib11\">Calahorrano et al., 2025</a>). The available sample size can therefore be considered sufficient.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "Among working pensioners, men are slightly overrepresented, accounting for 55.92% of the group. The health status of working pensioners is also somewhat better than that of non-working pensioners: 85.28% of working pensioners report at least satisfactory health, compared with 74.75% among non-working pensioners. Labor force participation declines steadily with age; approximately 40% of working pensioners are younger than 69. With an average age of 69.52 years, working pensioners are slightly younger than non-working pensioners, whose average age is 70.72 years.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "Pension income is lower among working pensioners than among non-working pensioners. Median annual pension income amounts to \u20ac11,640 for working pensioners, compared with \u20ac13,200 for non-working pensioners. The share of individuals residing in East Germany is lower among working pensioners (23.28%) than among non-working pensioners (29.14%). Working pensioners are also better educated on average: 36.83% hold a university degree, compared with 24.3% among non-working pensioners. These descriptive statistics closely correspond to the findings of <a href=\"#bib34\">Romeu Gordo et al. (2022)</a>.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "In addition to overall sample size, it is necessary to assess whether variation in working hours and labor income among working pensioners under the status quo is sufficiently large. The discrete choice methodology relies on defining a finite number of choice categories for all individuals in the sample. Preference parameters are identified from the observed choices under the status quo, which requires that a sufficient number of individuals are observed in each category. For pensioners, this implies that the sample must include not only non-working individuals but also pensioners who are engaged in paid work alongside pension receipt, albeit within the limits imposed by current regulations.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "<a href=\"#table1\">Table 1</a> summarizes the distribution of income from dependent employment and self-employment among pensioners with positive labor income. Median annual gross income from dependent employment amounts to \u20ac5,400 (corresponding to threshold for marginal employment in Germany),<a href=\"#fn6\"><sup>6</sup></a> while median income from self-employment is \u20ac18,019. Across all income deciles, self-employed pensioners earn more on average than those in dependent employment. Mean income is substantially higher than median income in both groups, indicating right-skewed distributions of labor income. Overall income variation can be considered sufficiently large.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "assets": [
+                                {
+                                    "footnotes": [
+                                        {
+                                            "text": [
+                                                {
+                                                    "text": "Authors\u2019 calculations based on SOEP 2020 (unweighted). Annual gross labor income of working pensioners aged 66\u201376, distinguished by dependent and self-employment. Income from main and secondary jobs is aggregated.",
+                                                    "type": "paragraph"
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "id": "table1",
+                                    "label": "Table 1",
+                                    "tables": [
+                                        "<table><thead><tr><th align=\"left\"/><th align=\"left\">Income from dependent employment</th><th align=\"left\">Income from self-employment</th></tr></thead><tbody><tr><td align=\"left\">Minimum</td><td align=\"center\">488.07</td><td align=\"center\">447</td></tr><tr><td align=\"left\">Maximum</td><td align=\"center\">249,996</td><td align=\"center\">720,000</td></tr><tr><td align=\"left\">Mean</td><td align=\"center\">15,170</td><td align=\"center\">42,967</td></tr><tr><td align=\"left\">SD</td><td align=\"center\">26,088</td><td align=\"center\">71,158</td></tr><tr><td align=\"left\">p25</td><td align=\"center\">4,393</td><td align=\"center\">8,400</td></tr><tr><td align=\"left\">Median</td><td align=\"center\">5,400</td><td align=\"center\">18,019</td></tr><tr><td align=\"left\">p75</td><td align=\"center\">15,590</td><td align=\"center\">58,800</td></tr><tr><td align=\"left\">N</td><td align=\"center\">365</td><td align=\"center\">172</td></tr></tbody></table>"
+                                    ],
+                                    "title": "Descriptive Statistics of (positive) Labor Income of Pensioners",
+                                    "type": "table"
+                                }
+                            ],
+                            "type": "figure"
+                        },
+                        {
+                            "text": "Among dependent employees, men have higher mean annual gross incomes (\u20ac18,245) than women (\u20ac12,044). Compared with <a href=\"#bib28\">Lorenz and Zwick (2021)</a>, mean incomes are somewhat lower, likely because that study restricts the sample to individuals with strong labor market attachment.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "The distribution of weekly working hours among dependent employees is shown in <a href=\"#fig1\">Figure 1</a>. Variation in working hours can be considered sufficiently large. Among dependent employees, working hours cluster around 10 and 40 hours per week. This pattern differs for the self-employed, for whom working hours cluster at multiples of ten (e.g., 20 hours, 30 hours). As self-employed individuals typically do not have fixed weekly working hours, these values likely reflect approximate or average reporting rather than exact schedules. The distribution of weekly working hours among self-employed pensioners is shown in <a href=\"#fig2\">Figure 2</a>.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "assets": [
+                                {
+                                    "id": "fig1",
+                                    "image": {
+                                        "alt": "",
+                                        "uri": "%iiif_uri%/00346%2Fijm-00346-fig001.tif",
+                                        "size": {
+                                            "width": 2205,
+                                            "height": 1603
+                                        },
+                                        "source": {
+                                            "mediaType": "image/jpeg",
+                                            "uri": "%iiif_uri%/00346%2Fijm-00346-fig001.tif/full/full/0/default.jpg",
+                                            "filename": "ijm-00346-fig001.jpg"
+                                        }
+                                    },
+                                    "label": "Figure 1",
+                                    "title": "Distribution of Weekly Working Hours of Dependent-Employee Pensioners.",
+                                    "type": "image"
+                                }
+                            ],
+                            "type": "figure"
+                        },
+                        {
+                            "assets": [
+                                {
+                                    "id": "fig2",
+                                    "image": {
+                                        "alt": "",
+                                        "uri": "%iiif_uri%/00346%2Fijm-00346-fig002.tif",
+                                        "size": {
+                                            "width": 2205,
+                                            "height": 1603
+                                        },
+                                        "source": {
+                                            "mediaType": "image/jpeg",
+                                            "uri": "%iiif_uri%/00346%2Fijm-00346-fig002.tif/full/full/0/default.jpg",
+                                            "filename": "ijm-00346-fig002.jpg"
+                                        }
+                                    },
+                                    "label": "Figure 2",
+                                    "title": "Distribution of Weekly Working Hours of Self-Employed Pensioners.",
+                                    "type": "image"
+                                }
+                            ],
+                            "type": "figure"
+                        },
+                        {
+                            "text": "Based on these distributions, the self-employed and dependent employees are pooled when defining working-time categories in order to ensure sufficiently large cell sizes. This decision is primarily driven by the fact that choice categories in a discrete choice model must be defined for all individuals, including those who are currently non-employed. Distinguishing between dependent and self-employment would therefore be non-trivial, as it would require specifying not only working-time choices but also occupational choices, particularly for individuals who are not currently working. Since the present paper aims to implement and test a relatively simple model variant, this distinction is omitted. Self-employed and dependent employees are henceforth treated jointly.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "Based on the observed distribution of working hours among employed pensioners, four working-time choice categories are defined. Working time within each category is set equal to the modal value, that is, the most frequently observed working hours among individuals in that range under the status quo. The categories are: (1) non-employment (zero weekly hours), (2) 1\u201310 hours per week (9 weekly hours), (3) 11\u201339 hours per week (20 weekly hours), and (4) 40 hours or more per week (40 weekly hours). <a href=\"#table2\">Table 2</a> summarizes the distribution of the sample across these four working-time categories.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "Although the majority of observations are non-employed under the status quo, all categories are sufficiently populated. While 82% of the sample do not work, 18% report positive labor income. This share is similar in magnitude to that reported by <a href=\"#bib28\">Lorenz and Zwick (2021)</a>.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "assets": [
+                                {
+                                    "footnotes": [
+                                        {
+                                            "text": [
+                                                {
+                                                    "text": "Authors\u2019 calculations based on SOEP 2020 (unweighted). Sample includes individuals aged 66\u201376 receiving a statutory pension.",
+                                                    "type": "paragraph"
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "id": "table2",
+                                    "label": "Table 2",
+                                    "tables": [
+                                        "<table><thead><tr><th align=\"left\">Working-time category</th><th align=\"left\">Count</th><th align=\"left\">Share</th></tr></thead><tbody><tr><td align=\"left\">Zero</td><td align=\"center\">2,443</td><td align=\"center\">82%</td></tr><tr><td align=\"left\">1 to 10 hours</td><td align=\"center\">249</td><td align=\"center\">8%</td></tr><tr><td align=\"left\">11 to 39 hours</td><td align=\"center\">162</td><td align=\"center\">5%</td></tr><tr><td align=\"left\">40 hours and more</td><td align=\"center\">113</td><td align=\"center\">4%</td></tr></tbody></table>"
+                                    ],
+                                    "title": "Distribution of Working-Time Categories",
+                                    "type": "table"
+                                }
+                            ],
+                            "type": "figure"
+                        }
+                    ],
+                    "id": "s3-1",
+                    "title": "3.1. Assessing data requirements and defining choice categories",
+                    "type": "section"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "After verifying that the dataset contains a sufficient number of observations and adequate variation in the relevant variables, the next step is to set up an initial conditional logit model specification. However, before specifying the associated utility function, we have to address a sample selection problem in the estimation strategy. Our estimation sample consists exclusively of individuals who have already entered retirement. Therefore, we have a selective sample, since older people who have decided not to enter retirement are not included. If unobserved factors that influence the retirement entry decision are correlated with unobserved factors that affect working-time choices during retirement, the conditional logit estimates may be biased. For example, individuals with a strong intrinsic motivation to work may retire later and work more hours during retirement. To address this concern, we apply an approximation of the two-stage selection correction procedure proposed by <a href=\"#bib16\">Dagsvik (2000)</a>. This framework provides a selection correction analogous to <a href=\"#bib25\">Heckman (1979)</a> but adapted to discrete choice settings with multiple alternatives in the second stage. Specifically, we use the first-order approximation of the conditional choice probabilities derived in Corollary 2 of <a href=\"#bib16\">Dagsvik (2000)</a> and insert it into the second stage likelihood. The probability that a person has not entered retirement, needed in the formula, is replaced by its estimates from a logit regression. This approximation has the convenient property that it preserves the conditional logit structure of the second-stage estimation, requiring only the addition of correction terms as regressors. A derivation of the selection-corrected log-likelihood formula is given in the appendix. The procedure consists of two steps:",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "Firstly, we estimate the probability that a person has entered retirement, using a logit model. Then we use the predicted probability from the logit model that a person is not retired to calculate a correction term for every individual. These correction terms are then included as additional regressors in the utility function regression in the second stage. The formula for the correction term is taken from <a href=\"#bib16\">Dagsvik (2000)</a> and takes the following form:",
+                            "type": "paragraph"
+                        },
+                        {
+                            "id": "E1",
+                            "label": "(1)",
+                            "mathml": "<math><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>Z</mi><mrow><mi>i</mi></mrow></msup><mo>=</mo><mo>\u2212</mo><mfrac><mrow><mi>log</mi><mo>\u2061</mo><msubsup><mrow><mover><mi>P</mi><mo stretchy=\"false\">^</mo></mover></mrow><mrow><mn>1</mn></mrow><mrow><mi>i</mi></mrow></msubsup></mrow><mrow><mn>1</mn><mo>\u2212</mo><msubsup><mrow><mover><mi>P</mi><mo stretchy=\"false\">^</mo></mover></mrow><mrow><mn>1</mn></mrow><mrow><mi>i</mi></mrow></msubsup></mrow></mfrac><mo>.</mo></mstyle></mstyle></mrow></mstyle></math>",
+                            "type": "mathml"
+                        },
+                        {
+                            "text": "<math id=\"inf1\"><mstyle><mrow><mstyle displaystyle=\"false\"><msubsup><mrow><mover><mi>P</mi><mo stretchy=\"false\">^</mo></mover></mrow><mrow><mn>1</mn></mrow><mrow><mi>i</mi></mrow></msubsup></mstyle></mrow></mstyle></math> is the estimated probability that an individual has not entered retirement. <math id=\"inf2\"><mstyle><mrow><mstyle displaystyle=\"false\"><msup><mi>Z</mi><mrow><mi>i</mi></mrow></msup></mstyle></mrow></mstyle></math> is a monotonically decreasing function of <math id=\"inf3\"><mstyle><mrow><mstyle displaystyle=\"false\"><msubsup><mrow><mover><mi>P</mi><mo stretchy=\"false\">^</mo></mover></mrow><mrow><mn>1</mn></mrow><mrow><mi>i</mi></mrow></msubsup></mstyle></mrow></mstyle></math>. When <math id=\"inf4\"><mstyle><mrow><mstyle displaystyle=\"false\"><msubsup><mrow><mover><mi>P</mi><mo stretchy=\"false\">^</mo></mover></mrow><mrow><mn>1</mn></mrow><mrow><mi>i</mi></mrow></msubsup></mstyle></mrow></mstyle></math> approaches zero, <math alttext=\"Z^{i}\" id=\"inf5\"><msup><mrow><mi>Z</mi></mrow><mrow><mi>i</mi></mrow></msup></math> approaches infinity. When <math id=\"inf6\"><mstyle><mrow><mstyle displaystyle=\"false\"><msubsup><mrow><mover><mi>P</mi><mo stretchy=\"false\">^</mo></mover></mrow><mrow><mn>1</mn></mrow><mrow><mi>i</mi></mrow></msubsup></mstyle></mrow></mstyle></math> approaches one, <math id=\"inf7\"><mstyle><mrow><mstyle displaystyle=\"false\"><msup><mi>Z</mi><mrow><mi>i</mi></mrow></msup></mstyle></mrow></mstyle></math> approaches one. When <math alttext=\"Z^{i}\" id=\"inf8\"><msup><mrow><mi>Z</mi></mrow><mrow><mi>i</mi></mrow></msup></math> is large, it is likely that a person has entered retirement and when <math id=\"inf9\"><mstyle><mrow><mstyle displaystyle=\"false\"><msup><mi>Z</mi><mrow><mi>i</mi></mrow></msup></mstyle></mrow></mstyle></math> is small it is unlikely. We estimate the logit regression of the probability that an individual has entered retirement, as well as the utility function separately for women and men, as the determinants of retirement entry decisions may differ by gender. For the first stage regression we use a larger sample compared to the previous section and the utility regressions in the second step. The minimum age is set to 63 years, since under German pension law this is the earliest age at which the individuals in our data set can claim old-age pension.<a href=\"#fn7\"><sup>7</sup></a> Included are not only retirees, but also non-retirees. The dependent variable is a binary variable equal to one if a person has entered retirement and zero otherwise. Similar regressors as in <a href=\"#bib7\">B\u00f6rsch-Supan (2000)</a> and <a href=\"#bib20\">Giesecke (2018)</a> are used. The independent variables included and the regression results can be found and are discussed in <a href=\"#A1-T1\">Table A1</a>.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "We validate our model by comparing the distribution predicted by the model with the actual observed distribution.<a href=\"#fn8\"><sup>8</sup></a> The comparison of the distributions is reported in <a href=\"#table3\">Table 3</a>.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "Overall, the estimated distribution matches the observed distribution very closely. The group of retirees is a slightly overpredicted. The relatively small deviations between the observed and predicted distributions indicate that the logit regression provides a good representation of the factors influencing retirement entry. Since we set a minimum age of 63 the majority of the individuals considered have already entered retirement. The model achieves a pseudo-R<sup>2</sup> of 0.51 for women and 0.56 for men.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "In the next step the correction term is calculated. For each individual, the probability of retirement is predicted, using the estimated model. Subtracting the result from one yields the probability that a person is not retired, <math id=\"inf10\"><mstyle><mrow><mstyle displaystyle=\"false\"><msubsup><mrow><mover><mi>P</mi><mo stretchy=\"false\">^</mo></mover></mrow><mrow><mn>1</mn></mrow><mrow><mi>i</mi></mrow></msubsup></mstyle></mrow></mstyle></math>, which enters <a href=\"#E1\">Equation 1</a>. Then <math id=\"inf11\"><mstyle><mrow><mstyle displaystyle=\"false\"><msup><mi>Z</mi><mrow><mi>i</mi></mrow></msup></mstyle></mrow></mstyle></math> is calculated for each individual <i>i</i>. This variable is then used as a regressor in the estimation of the utility functions, discussed in the next section.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "assets": [
+                                {
+                                    "footnotes": [
+                                        {
+                                            "text": [
+                                                {
+                                                    "text": "Authors\u2019 calculations based on SOEP 2020. The sample includes individuals aged 63-76.",
+                                                    "type": "paragraph"
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "id": "table3",
+                                    "label": "Table 3",
+                                    "tables": [
+                                        "<table><thead><tr><th align=\"left\">Category</th><th align=\"left\">Women observed</th><th align=\"left\">Women predicted</th><th align=\"left\">Men observed</th><th align=\"left\">Men predicted</th></tr></thead><tbody><tr><td align=\"left\">Not retired</td><td align=\"center\">19.95%</td><td align=\"center\">18.34%</td><td align=\"center\">18.95%</td><td align=\"center\">17.43%</td></tr><tr><td align=\"left\">Retired</td><td align=\"center\">80.05%</td><td align=\"center\">81.66%</td><td align=\"center\">81.05%</td><td align=\"center\">82.57%</td></tr></tbody></table>"
+                                    ],
+                                    "title": "Logit Regression Model Fit",
+                                    "type": "table"
+                                }
+                            ],
+                            "type": "figure"
+                        }
+                    ],
+                    "id": "s3-2",
+                    "title": "3.2. Selection correction procedure",
+                    "type": "section"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "After calculating the selection correction term, the next step is to set up an initial model specification for the utility function regression. Several additional exclusions are applied to the dataset. Individuals with missing information on health status or income variables are removed. Same-sex couples are excluded due to the small number of observations. Furthermore, individuals who are assumed to have limited labor supply flexibility are excluded, including, for example, severely disabled persons. After applying these restrictions, the final estimation sample consists of 1,997 individuals for whom labor supply adjustment effects can be simulated.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "The standard discrete choice methodology is based on estimating a utility function that captures the idea that both income and leisure generate utility. The extent to which each of these dimensions contributes to utility may depend on individual characteristics such as gender or the number of children in the household. Moving to a higher working-time category increases income but reduces leisure. Actual choices therefore depend on individuals\u2019 relative preferences for income and leisure.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "The utility function is estimated using a conditional logit model. As in the previous regression, estimation is carried out separately for women and men. In principle, the discrete choice framework allows for the modeling of joint household decisions, where both partners simultaneously choose their respective working hours. For couples, however, this would require 16 choice categories instead of four, which would substantially complicate estimation given the small sample size. Therefore, the simplified model developed here does not simulate joint household decisions. Instead, singles and couples are pooled, and estimation is stratified by gender only.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "Several alternative specifications of the utility function are compared. Ultimately, a quadratic functional form is found to provide the best fit and is therefore adopted in the following analysis (see <a href=\"#E2\">Equation 2</a>). In this specification, both income and leisure enter the utility function linearly and quadratically, along with interaction terms involving additional explanatory variables. Various control variables are tested. Since only income and leisure vary across working-time categories, all additional explanatory variables must interact with one of these two dimensions. Model selection is based on comparisons of different specifications using the Akaike Information Criterion (AIC) and overall model fit.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "Utility is specified as follows. Individual <i>i</i> chooses alternative <i>j</i> and derives utility <math alttext=\"U_{ij}\" id=\"inf12\"><msub><mrow><mi>U</mi></mrow><mrow><mi>i</mi><mi>j</mi></mrow></msub></math>, which consists of a deterministic component <math alttext=\"V_{ij},\\ \" id=\"inf13\"><msub><mrow><mi>V</mi></mrow><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>,</mo><mi> </mi></math> a selection correction term <math alttext=\"Z^{i}\" id=\"inf14\"><msup><mrow><mi>Z</mi></mrow><mrow><mi>i</mi></mrow></msup></math> and an error term <math alttext=\"\\varepsilon _{ij}\" id=\"inf15\"><msub><mrow><mi>\u03b5</mi></mrow><mrow><mi>i</mi><mi>j</mi></mrow></msub></math>. Leisure <math alttext=\"l_{j}\" id=\"inf16\"><msub><mrow><mi>l</mi></mrow><mrow><mi>j</mi></mrow></msub></math> and household net income <math alttext=\"C_{ij}\" id=\"inf17\"><msub><mrow><mi>C</mi></mrow><mrow><mi>i</mi><mi>j</mi></mrow></msub></math> enter the utility function linearly and quadratically, as well as through a cross-interaction term:",
+                            "type": "paragraph"
+                        },
+                        {
+                            "id": "E2",
+                            "label": "(2)",
+                            "mathml": "<math><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable columnalign=\"left left\" columnspacing=\"1em\" rowspacing=\"4pt\"><mtr><mtd><msub><mi>U</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><msub><mi>V</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>+</mo><msup><mi>Z</mi><mi>i</mi></msup><msub><mi>\u03b8</mi><mi>j</mi></msub><mo>+</mo><msub><mi>\u03b5</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></mtd></mtr><mtr><mtd><mspace width=\"1em\"/><mtext>\u00a0</mtext><mo>=</mo><msub><mi>l</mi><mi>j</mi></msub><msub><mi>\u03b2</mi><mrow><mi>l</mi><mi>i</mi></mrow></msub><mo>+</mo><msub><mi>C</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><msub><mi>\u03b2</mi><mrow><mi>c</mi><mi>i</mi></mrow></msub><mo>+</mo><msubsup><mi>l</mi><mi>j</mi><mn>2</mn></msubsup><msub><mi>\u03b2</mi><mrow><msup><mi>l</mi><mn>2</mn></msup></mrow></msub><mo>+</mo><msubsup><mi>C</mi><mrow><mi>i</mi><mi>j</mi></mrow><mn>2</mn></msubsup><msub><mi>\u03b2</mi><mrow><msup><mi>c</mi><mn>2</mn></msup></mrow></msub><mo>+</mo><msub><mi>C</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><msub><mi>l</mi><mi>j</mi></msub><msub><mi>\u03b2</mi><mrow><mi>c</mi><mi>l</mi></mrow></msub><mo>+</mo><msubsup><mi>X</mi><mi>i</mi><mo>\u2032</mo></msubsup><msub><mi>S</mi><mi>j</mi></msub><msub><mi>\u03b2</mi><mi>x</mi></msub><mo>+</mo><msup><mi>Z</mi><mi>i</mi></msup><msub><mi>\u03b8</mi><mi>j</mi></msub><mo>+</mo><msub><mi>\u03b5</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>.</mo></mtd></mtr></mtable></mstyle></mrow></mstyle></math>",
+                            "type": "mathml"
+                        },
+                        {
+                            "text": "Observed heterogeneity in preferences for leisure and income is captured through the vector of control variables <math alttext=\"X_{i}\" id=\"inf18\"><msub><mrow><mi>X</mi></mrow><mrow><mi>i</mi></mrow></msub></math>, which interact with the category characteristics <math alttext=\"S_{j}\" id=\"inf19\"><msub><mrow><mi>S</mi></mrow><mrow><mi>j</mi></mrow></msub></math> (income and leisure). Specifically, the following controls are included (see <a href=\"#table4\">Table 4</a> for the estimation results). Age is included as an interaction with leisure, as preferences for work (and thus for leisure) may change with increasing age. A variable indicating whether a care-dependent person lives in the household is also included and interacted with leisure, reflecting the idea that caregiving responsibilities may increase time demands and influence labor supply decisions. Childcare responsibilities, interpreted as potential grandchild care, are likewise interacted with leisure. Health status is another likely determinant of labor supply and is therefore included as a dummy variable interacted with leisure, taking the value one if self-reported health is at least satisfactory. Potential differences in income preferences between East and West Germany are captured by including an East Germany dummy interacted with income. As is common in the literature, a dummy variable indicating the receipt of social transfers is also included to capture potential stigma effects associated with benefit receipt.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "assets": [
+                                {
+                                    "footnotes": [
+                                        {
+                                            "text": [
+                                                {
+                                                    "text": "Authors\u2019 calculations based on SOEP 2020. Sample includes individuals aged 66\u201376 receiving a statutory pension.",
+                                                    "type": "paragraph"
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "id": "table4",
+                                    "label": "Table 4",
+                                    "tables": [
+                                        "<table><thead><tr><th align=\"left\" rowspan=\"2\">Working-time category</th><th align=\"center\" colspan=\"3\">Women</th><th align=\"center\" colspan=\"3\">Men</th></tr><tr><th align=\"left\">Coefficient</th><th align=\"left\">Std. Error</th><th align=\"left\">p-Value</th><th align=\"left\">Coefficient</th><th align=\"left\">Std. Error</th><th align=\"left\">p-Value</th></tr></thead><tbody><tr><td align=\"left\">Income</td><td align=\"center\">0.001</td><td align=\"center\">0.000</td><td align=\"center\">0.012</td><td align=\"center\">0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.002</td></tr><tr><td align=\"left\">Leisure</td><td align=\"center\">-4.273</td><td align=\"center\">3.906</td><td align=\"center\">0.274</td><td align=\"center\">1.089</td><td align=\"center\">2.412</td><td align=\"center\">0.652</td></tr><tr><td align=\"left\">Income squared</td><td align=\"center\">-0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.965</td><td align=\"center\">-0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.010</td></tr><tr><td align=\"left\">Income x Leisure</td><td align=\"center\">-0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.381</td><td align=\"center\">0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.434</td></tr><tr><td align=\"left\">Leisure squared</td><td align=\"center\">0.004</td><td align=\"center\">0.001</td><td align=\"center\">0.000</td><td align=\"center\">0.002</td><td align=\"center\">0.001</td><td align=\"center\">0.013</td></tr><tr><td align=\"left\">Leisure x Age</td><td align=\"center\">0.097</td><td align=\"center\">0.111</td><td align=\"center\">0.381</td><td align=\"center\">-0.039</td><td align=\"center\">0.068</td><td align=\"center\">0.562</td></tr><tr><td align=\"left\">Leisure x Age squared</td><td align=\"center\">-0.001</td><td align=\"center\">0.001</td><td align=\"center\">0.449</td><td align=\"center\">0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.547</td></tr><tr><td align=\"left\">Leisure x Caregiving</td><td align=\"center\">0.038</td><td align=\"center\">0.032</td><td align=\"center\">0.236</td><td align=\"center\">-0.021</td><td align=\"center\">0.020</td><td align=\"center\">0.295</td></tr><tr><td align=\"left\">Leisure x Childcare</td><td align=\"center\">0.021</td><td align=\"center\">0.014</td><td align=\"center\">0.138</td><td align=\"center\">0.027</td><td align=\"center\">0.014</td><td align=\"center\">0.051</td></tr><tr><td align=\"left\">Leisure x Health</td><td align=\"center\">-0.024</td><td align=\"center\">0.010</td><td align=\"center\">0.006</td><td align=\"center\">-0.026</td><td align=\"center\">0.007</td><td align=\"center\">0.000</td></tr><tr><td align=\"left\">Income x East Germany</td><td align=\"center\">-0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.025</td><td align=\"center\">0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.675</td></tr><tr><td align=\"left\">Transfer receipt</td><td align=\"center\">-0.764</td><td align=\"center\">0.353</td><td align=\"center\">0.030</td><td align=\"center\">0.205</td><td align=\"center\">0.365</td><td align=\"center\">0.574</td></tr><tr><td align=\"left\">Z<sub>2</sub></td><td align=\"center\">0.047</td><td align=\"center\">0.092</td><td align=\"center\">0.612</td><td align=\"center\">-0.264</td><td align=\"center\">0.072</td><td align=\"center\">0.000</td></tr><tr><td align=\"left\">Z<sub>3</sub></td><td align=\"center\">0.418</td><td align=\"center\">0.163</td><td align=\"center\">0.010</td><td align=\"center\">-0.296</td><td align=\"center\">0.122</td><td align=\"center\">0.016</td></tr><tr><td align=\"left\">Z<sub>4</sub></td><td align=\"center\">0.274</td><td align=\"center\">0.320</td><td align=\"center\">0.391</td><td align=\"center\">-0.545</td><td align=\"center\">0.203</td><td align=\"center\">0.007</td></tr><tr><td align=\"left\">Observations</td><td align=\"center\">4,272</td><td align=\"left\"/><td align=\"left\"/><td align=\"center\">3,716</td><td align=\"left\"/><td align=\"left\"/></tr><tr><td align=\"left\">Pseudo R<sup>2</sup></td><td align=\"center\">0.5604</td><td align=\"left\"/><td align=\"left\"/><td align=\"center\">0.4187</td><td align=\"left\"/><td align=\"left\"/></tr><tr><td align=\"left\">P-Value Wald-Test for Z-Variables</td><td align=\"center\">0.000</td><td align=\"left\"/><td align=\"left\"/><td align=\"center\">0.000</td><td align=\"left\"/><td align=\"left\"/></tr><tr><td align=\"left\">AIC</td><td align=\"center\">1,332</td><td align=\"left\"/><td align=\"left\"/><td align=\"center\">1,525</td><td align=\"left\"/><td align=\"left\"/></tr></tbody></table>"
+                                    ],
+                                    "title": "Regression Results of the Utility Function \u2013 Conditional Logit Model",
+                                    "type": "table"
+                                }
+                            ],
+                            "type": "figure"
+                        },
+                        {
+                            "text": "The variable <math alttext=\"Z^{i}\" id=\"inf20\"><msup><mrow><mi>Z</mi></mrow><mrow><mi>i</mi></mrow></msup></math> is the selection correction term, and we allow its coefficient to vary across working-time categories <i>j</i>. Therefore, we include three binary variables for the working-time categories j = 2, 3, 4 which are multiplied by  <math id=\"inf21\"><mstyle><mrow><mstyle displaystyle=\"false\"><msup><mi>Z</mi><mi>i</mi></msup><mo>:</mo><msup><mi>Z</mi><mi>i</mi></msup><mi>j</mi><mo>=</mo><msup><mi>Z</mi><mi>i</mi></msup><mi>x</mi><mspace width=\"thinmathspace\"/><msub><mrow><mn mathvariant=\"double-struck\">1</mn></mrow><mi>k</mi></msub><mrow><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">k</mi><mo>=</mo><mi mathvariant=\"normal\">j</mi><mo stretchy=\"false\">)</mo></mrow></mstyle></mrow></mstyle></math>  , where  <math id=\"inf22\"><mstyle><mrow><mstyle displaystyle=\"false\"><msub><mrow><mn mathvariant=\"double-struck\">1</mn></mrow><mrow><mi>k</mi></mrow></msub></mstyle></mrow></mstyle></math> is the indicator function. <math alttext=\"Z^{i}j\\ \" id=\"inf23\"><msup><mrow><mi>Z</mi></mrow><mrow><mi>i</mi></mrow></msup><mi>j</mi><mi> </mi></math> is equal to <math alttext=\"Z^{i}\" id=\"inf24\"><msup><mrow><mi>Z</mi></mrow><mrow><mi>i</mi></mrow></msup></math> if the observation is in working-time category <i>j</i> and zero otherwise. The first working-time category serves as the reference category. The identification of the selection coefficients relies on exclusion restrictions: The first stage regression has to include variables that affect the retirement entry decision, but not the labor supply choice conditional on retirement. Several variables are included in our first stage regression that are not part of the second stage regression, including working experience (years worked part-time or full-time), migration background, home ownership and disability status (disabled people are excluded from the sample of our second stage regression). The correction term <math alttext=\"Z^{i}\" id=\"inf25\"><msup><mrow><mi>Z</mi></mrow><mrow><mi>i</mi></mrow></msup></math> also exhibits sufficient variation in the sample of the second stage to identify the selection parameters: The standard deviation equals 1.15, the interquartile range spans from 3.51 (25<sup>th</sup> percentile) to 5.21 (75<sup>th</sup> percentile), and values range from 1.25 to 6.54.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "<a href=\"#table4\">Table 4</a> reports the estimation results of the utility function separately for women and men. Income and squared leisure are statistically significant, as is health status. For women the binary variable for East Germany is statistically significant, as well as transfer receipt, but not for men.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "Z<sub>2</sub>, Z<sub>3</sub> and Z<sub>4</sub> are the correction terms for working-time categories 2-4. For women, the estimated coefficients are significant only for the third working-time category. This coefficient is positive. For men, all three coefficients are statistically significant, negative and increasing in magnitude across the working-time categories. The null hypothesis of the Wald test that all <math alttext=\"Z^{i}\" id=\"inf26\"><msup><mrow><mi>Z</mi></mrow><mrow><mi>i</mi></mrow></msup></math>-coefficients are jointly equal to zero, is rejected for both genders. This indicates that the retirement entry decision is not independent of working-time preferences conditional on retirement. Since <math alttext=\"Z^{i}\" id=\"inf27\"><msup><mrow><mi>Z</mi></mrow><mrow><mi>i</mi></mrow></msup></math> is larger for individuals with a high probability of being retired, a negative coefficient for the correction terms for men implies that men who select into retirement have unobserved characteristics that make them less likely to work during retirement. For women the selection effect is weaker than for men. The positive coefficient for the third working-time category suggests that women who transition into retirement have a preference for part-time work. One possible explanation is an employment history in which part-time work was already typical prior to retirement.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "s3-3",
+                    "title": "3.3. Definition of the utility function and estimation of preference parameters",
+                    "type": "section"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "This section describes the validation of the model. In the previous step, several alternative model specifications were already compared using the Akaike Information Criterion (AIC) and overall model fit. For the utility function ultimately employed, <a href=\"#table5\">Table 5</a> reports the model fit. The table compares the observed distribution of working-time categories in the data with the distribution predicted by the model. Overall, the estimated distribution matches the observed distribution very closely. For women the second working-time category is slightly overestimated, while the third category is slightly underestimated. For men the distribution is matched almost perfectly. The relatively small deviations between the observed and predicted distributions indicate that the utility function defined above provides a good representation of working-time decisions.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "assets": [
+                                {
+                                    "footnotes": [
+                                        {
+                                            "text": [
+                                                {
+                                                    "text": "Authors\u2019 calculations based on SOEP 2020. The sample includes individuals aged 66\u201376 receiving a statutory pension.",
+                                                    "type": "paragraph"
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "id": "table5",
+                                    "label": "Table 5",
+                                    "tables": [
+                                        "<table><thead><tr><th align=\"left\">Working-time category</th><th align=\"left\">Women (Observed)</th><th align=\"left\">Women (Predicted)</th><th align=\"left\">Men (Observed)</th><th align=\"left\">Men (Predicted)</th></tr></thead><tbody><tr><td align=\"left\">1</td><td align=\"center\">82.02%</td><td align=\"center\">81.80%</td><td align=\"center\">73.74%</td><td align=\"center\">73.75%</td></tr><tr><td align=\"left\">2</td><td align=\"center\">8.80%</td><td align=\"center\">9.32%</td><td align=\"center\">11.73%</td><td align=\"center\">11.69%</td></tr><tr><td align=\"left\">3</td><td align=\"center\">6.18%</td><td align=\"center\">5.82%</td><td align=\"center\">7.10%</td><td align=\"center\">7.13%</td></tr><tr><td align=\"left\">4</td><td align=\"center\">3.00%</td><td align=\"center\">3.06%</td><td align=\"center\">7.43%</td><td align=\"center\">7.42%</td></tr></tbody></table>"
+                                    ],
+                                    "title": "Model Fit",
+                                    "type": "table"
+                                }
+                            ],
+                            "type": "figure"
+                        },
+                        {
+                            "assets": [
+                                {
+                                    "footnotes": [
+                                        {
+                                            "text": [
+                                                {
+                                                    "text": "Authors\u2019 calculations based on SOEP 2020. The table reports the percentage change in total working hours (including changes in labor market participation) resulting from a 1% increase in the gross hourly wage. Sample includes individuals aged 66\u201376 receiving a statutory pension.",
+                                                    "type": "paragraph"
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "id": "table6",
+                                    "label": "Table 6",
+                                    "tables": [
+                                        "<table><thead><tr><th align=\"left\"/><th align=\"left\">Elasticity</th></tr></thead><tbody><tr><td align=\"left\">Women</td><td align=\"center\">0.34</td></tr><tr><td align=\"left\">Men</td><td align=\"center\">0.21</td></tr></tbody></table>"
+                                    ],
+                                    "title": "Gross Hourly Wage Elasticity",
+                                    "type": "table"
+                                }
+                            ],
+                            "type": "figure"
+                        },
+                        {
+                            "text": "Next, marginal utility with respect to income and leisure is evaluated. Marginal utility indicates the change in utility associated with an additional (marginal) unit of income or leisure. For income, marginal utility is expected to be positive for almost all observations, whereas for leisure there may also be preferences against leisure (and in favor of work). Accordingly, marginal utility of leisure can be negative for some individuals. For income, marginal utility is positive in 100.00% of observations for women and in 99.92% for men. For leisure, marginal utility is positive in 39.48% of cases for men and in 75.40% for women. The share for women is similar to results found in the literature for the general working age population (e.g. <a href=\"#bib4\">Bargain et al., 2010</a>; <a href=\"#bib26\">Rostam-Afschar et al., 2017</a>). For men, the share with positive marginal utility of leisure is very low compared to the literature. We attribute this finding to the negative coefficients for the correction term, which remove upward bias in the preferences for leisure.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "In the next step, gross hourly wage elasticities are computed separately for women and men. These elasticities are commonly used in the discrete choice literature for model comparison and validation. The gross hourly wage elasticity captures how labor supply responds to an increase in the gross hourly wage. The effect can be either positive or negative. On the one hand, a higher hourly wage makes work more attractive, leading individuals to substitute leisure with work (positive substitution effect). On the other hand, a higher wage allows individuals to achieve a given income level with fewer working hours; holding hours constant, individuals become \u201cricher\u201d and demand more leisure (negative income effect). <a href=\"#table6\">Table 6</a> reports the estimated elasticities. A 1% increase in the gross hourly wage raises total working hours (including changes in labor market participation) by 0.34% for women and by 0.21% for men. Thus, the substitution effect dominates the income effect. Both the sign and the magnitude of these elasticities are consistent with findings in the literature for the general working-age population (see, e.g., <a href=\"#bib26\">Rostam-Afschar et al., 2017</a>).",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "Subsequently, the model is subjected to several plausibility checks using test simulations. Rather than simulating actual or planned policy reforms, stylized reform scenarios are considered to assess whether the model generates plausible behavioral responses. Specifically, household net income including transfers (which forms the basis for estimating the utility function) is manipulated, and the resulting changes in labor market participation, defined as the share of individuals working (categories 2\u20134), and working hours are examined.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "First, household net income is increased by various percentages in all categories with positive working hours (categories 2\u20134), while income in category 1 remains unchanged. Among the variants analyzed, one specific scenario involves a 5.5% increase in disposable household income. This aligns closely with the impact of tax-exempt income within the framework of the German active pension system on retirees' net household income, as estimated by <a href=\"#bib8\">Br\u00fcll et al. (2024)</a>. Consequently, this variant serves as a rudimentary approximation of the active pension effect, albeit without explicitly modeling the precise legal or structural details of the reform. The results are shown in <a href=\"#table7\">Table 7</a>. For both women and men, labor market participation and working hours increase. The difference between \u201cworking hours (total)\u201d and \u201cworking hours (employed only)\u201d is that the former also includes changes due to increased labor market participation (i.e., transitions from zero to positive hours), whereas the latter captures only changes in hours among those already employed.<a href=\"#fn9\"><sup>9</sup></a> The results show that increased labor market participation accounts for a large share of the total increase in working hours. Changes in working hours among the already employed are substantially smaller in all cases. Overall effects are stronger for women than for men. This reflects the fact that, in the status quo, a larger share of men than women already work during retirement, leaving less scope for additional adjustment among men.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "In a further step, annual household net income is increased by a fixed euro amount rather than by a percentage. The results of this reform scenario are shown in <a href=\"#table8\">Table 8</a>. Fixed amounts differ across categories in some cases, but income in category 1 remains unchanged, implying that household net income under non-employment is constant. As in the percentage increase scenario, labor market participation and total working hours increase. This is driven by the fact that previously non-employed individuals can expect substantially higher income if they choose a category with positive working hours. In contrast to the previous results, however, working hours among those already employed decline when categories 2\u20134 receive the same fixed amount. This reflects an income effect: individuals who already work substantial hours in the status quo can reduce their working hours while still receiving the income transfer. In some cases, they may even have higher income than in the status quo despite working fewer hours. This negative effect becomes stronger as the size of the transfer increases. Due to the quadratic specification of the utility function and the negative coefficient on the squared income term, income exhibits diminishing marginal utility, while the marginal utility of leisure continues to increase. As a result, individuals with higher income place greater value on additional leisure and switch to lower working-time categories.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "If the transfer is instead paid only to individuals working full-time (category 4), the negative effect on working hours among the employed disappears. In this case, individuals cannot reduce their working hours while still receiving the transfer. Working hours also increase when the fixed amount rises with the working-time category. This is intuitive, as such a design not only incentivizes labor market participation but also encourages individuals to increase their labor supply intensity.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "assets": [
+                                {
+                                    "footnotes": [
+                                        {
+                                            "text": [
+                                                {
+                                                    "text": "Authors\u2019 calculations based on SOEP 2020. Annual household net income is increased by various percentages in categories 2\u20134; category 1 is excluded. Sample includes individuals aged 66\u201376 receiving a statutory pension.",
+                                                    "type": "paragraph"
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "id": "table7",
+                                    "label": "Table 7",
+                                    "tables": [
+                                        "<table><thead><tr><th align=\"left\" rowspan=\"2\">Increase in annual household net income</th><th align=\"center\" colspan=\"3\">Women</th></tr><tr><th align=\"left\">\u0394 participation (pp)</th><th align=\"left\">\u0394 working hours (%) total</th><th align=\"left\">\u0394 working hours (%) employed only</th></tr></thead><tbody><tr><td align=\"left\">1%</td><td align=\"center\">0.119</td><td align=\"center\">1.457</td><td align=\"center\">0.106</td></tr><tr><td align=\"left\">5.5%</td><td align=\"center\">0.671</td><td align=\"center\">8.213</td><td align=\"center\">0.587</td></tr><tr><td align=\"left\">10%</td><td align=\"center\">1.252</td><td align=\"center\">15.318</td><td align=\"center\">1.096</td></tr><tr><td align=\"left\">30%</td><td align=\"center\">4.161</td><td align=\"center\">51.090</td><td align=\"center\">3.825</td></tr><tr><td align=\"left\">50%</td><td align=\"center\">7.465</td><td align=\"center\">92.079</td><td align=\"center\">7.289</td></tr><tr><td align=\"left\">100%</td><td align=\"center\">16.010</td><td align=\"center\">200.989</td><td align=\"center\">19.141</td></tr><tr><td align=\"left\" rowspan=\"2\"><b>Increase in annual household net income</b></td><td align=\"center\" colspan=\"3\"><b>Men</b></td></tr><tr><td align=\"left\"><b>\u0394 participation (pp)</b></td><td align=\"center\"><b>\u0394 working hours (%) total</b></td><td align=\"center\"><b>\u0394 working hours (%) employed only</b></td></tr><tr><td align=\"left\">1%</td><td align=\"center\">0.072</td><td align=\"center\">0.698</td><td align=\"center\">0.037</td></tr><tr><td align=\"left\">5.5%</td><td align=\"center\">0.397</td><td align=\"center\">3.876</td><td align=\"center\">0.205</td></tr><tr><td align=\"left\">10%</td><td align=\"center\">0.729</td><td align=\"center\">7.109</td><td align=\"center\">0.377</td></tr><tr><td align=\"left\">30%</td><td align=\"center\">2.265</td><td align=\"center\">22.099</td><td align=\"center\">1.172</td></tr><tr><td align=\"left\">50%</td><td align=\"center\">3.891</td><td align=\"center\">37.936</td><td align=\"center\">1.998</td></tr><tr><td align=\"left\">100%</td><td align=\"center\">8.110</td><td align=\"center\">79.208</td><td align=\"center\">4.292</td></tr></tbody></table>"
+                                    ],
+                                    "title": "Increasing Household Net Income of Working Individuals by Different Percentages",
+                                    "type": "table"
+                                }
+                            ],
+                            "type": "figure"
+                        },
+                        {
+                            "assets": [
+                                {
+                                    "footnotes": [
+                                        {
+                                            "text": [
+                                                {
+                                                    "text": "Authors\u2019 calculations based on SOEP 2020. Annual household net income is increased by fixed euro amounts in selected categories; category 1 is excluded. Sample includes individuals aged 66\u201376 receiving a statutory pension.",
+                                                    "type": "paragraph"
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "id": "table8",
+                                    "label": "Table 8",
+                                    "tables": [
+                                        "<table><thead><tr><th align=\"left\" rowspan=\"2\">Increase in annual household net income</th><th align=\"center\" colspan=\"3\">Women</th></tr><tr><th align=\"left\">\u0394 participation (pp)</th><th align=\"left\">\u0394 working hours (%) total</th><th align=\"left\">\u0394 working hours (%) employed only</th></tr></thead><tbody><tr><td align=\"left\">\u20ac10,000, categories 2\u20134</td><td align=\"center\">3.622</td><td align=\"center\">39.748</td><td align=\"center\">-1.386</td></tr><tr><td align=\"left\">\u20ac100,000, categories 2\u20134</td><td align=\"center\">37.467</td><td align=\"center\">395.553</td><td align=\"center\">-30.005</td></tr><tr><td align=\"left\">\u20ac10,000, category 4</td><td align=\"center\">0.516</td><td align=\"center\">16.478</td><td align=\"center\">10.619</td></tr><tr><td align=\"left\">\u20ac100,000, category 4</td><td align=\"center\">20.933</td><td align=\"center\">637.400</td><td align=\"center\">399.643</td></tr><tr><td align=\"left\">\u20ac10k (cat. 2), \u20ac20k (cat. 3), \u20ac30k (cat. 4)</td><td align=\"center\">6.522</td><td align=\"center\">109.972</td><td align=\"center\">35.898</td></tr><tr><td align=\"left\" rowspan=\"2\"><b>Increase in annual household net income</b></td><td align=\"center\" colspan=\"3\"><b>Men</b></td></tr><tr><td align=\"left\"><b>\u0394 participation (pp)</b></td><td align=\"center\"><b>\u0394 working hours (%) total</b></td><td align=\"center\"><b>\u0394 working hours (%) employed only</b></td></tr><tr><td align=\"left\">\u20ac10,000, categories 2\u20134</td><td align=\"center\">1.808</td><td align=\"center\">15.302</td><td align=\"center\">-1.403</td></tr><tr><td align=\"left\">\u20ac100,000, categories 2\u20134</td><td align=\"center\">20.155</td><td align=\"center\">157.139</td><td align=\"center\">-29.036</td></tr><tr><td align=\"left\">\u20ac10,000, category 4</td><td align=\"center\">0.434</td><td align=\"center\">9.574</td><td align=\"center\">5.568</td></tr><tr><td align=\"left\">\u20ac100,000, category 4</td><td align=\"center\">8.170</td><td align=\"center\">176.936</td><td align=\"center\">101.464</td></tr><tr><td align=\"left\">\u20ac10k (cat. 2), \u20ac20k (cat. 3), \u20ac30k (cat. 4)</td><td align=\"center\">3.326</td><td align=\"center\">42.297</td><td align=\"center\">11.570</td></tr></tbody></table>"
+                                    ],
+                                    "title": "Increasing Household Net Income by Fixed Amounts",
+                                    "type": "table"
+                                }
+                            ],
+                            "type": "figure"
+                        }
+                    ],
+                    "id": "s3-4",
+                    "title": "3.4. Model validation",
+                    "type": "section"
+                }
+            ],
+            "id": "s3",
+            "title": "3. Development of a model variant for pensioners",
+            "type": "section"
+        },
+        {
+            "content": [
+                {
+                    "content": [
+                        {
+                            "text": "To estimate the sensitivity of our model, we lower the cut-off age of our sample to 63 years (previously the cut-off age was 66 years). The sample considered (in stage two) increases by 102 female and 84 male retired individuals. Of these 186 individuals, 77 have positive labor income. The share of working individuals in this age group is larger compared to the age group above 66 years. In the first step we compare the mean of the Z-values for the new individuals and the previous group. For the age group between 63 and 66 years the mean Z-value is much smaller compared to the group of age 66 years and above. This implies that on average individuals below 66 have a low (estimated) probability of being retired. We estimate the utility functions of Section 3 again for this larger sample. The result can be found in <a href=\"#A1-T2\">Table A2</a> in the appendix. The share of positive marginal utility of leisure increases for men to 49.95% and for women to 82.59%. This increase is primarily driven by the weakened selection correction in the extended model. The Z-values for individuals aged 63-65 are substantially lower. This is reflected in the estimates for the Z-terms, where Z2 and Z3 are lower in magnitude compared to the previous results. Only the term for Z4 is larger in magnitude. Since the selection correction was more pronounced for men the increase of the share of positive marginal utility of leisure for men is larger than for women. The share of positive marginal utility of income remains unchanged for both genders. The labor supply elasticity decreases for women to 0.24% and stays the same for men. This can be explained by the share of working pensioners in the status quo. Increasing the sample size reduces the share of individuals in category one (not working) for women by 2.45 percentage points and for men by 0.79 percentage points. Therefore, the elasticity decreases for women. This effect is also visible in the reform scenarios. <a href=\"#table9\">Table 9</a> summarizes the results of an increase in the net household income of 10% for the working-time categories 2-4 for our extended sample.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "assets": [
+                                {
+                                    "footnotes": [
+                                        {
+                                            "text": [
+                                                {
+                                                    "text": "Authors\u2019 calculations based on SOEP 2020. Annual household net income is increased by 10% for categories 2-4. Sample includes individuals aged 63\u201376 receiving a statutory pension.",
+                                                    "type": "paragraph"
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "id": "table9",
+                                    "label": "Table 9",
+                                    "tables": [
+                                        "<table><thead><tr><th align=\"left\"/><th align=\"left\">\u0394 participation (pp)</th><th align=\"left\">\u0394 working hours (%) total</th><th align=\"left\">\u0394 working hours (%) employed only</th></tr></thead><tbody><tr><td align=\"left\">Women</td><td align=\"center\">0.944</td><td align=\"center\">9.494</td><td align=\"center\">0.680</td></tr><tr><td align=\"left\">Men</td><td align=\"center\">0.830</td><td align=\"center\">6.835</td><td align=\"center\">0.229</td></tr></tbody></table>"
+                                    ],
+                                    "title": "Increasing Household Net Income of Working Individuals by 10%",
+                                    "type": "table"
+                                }
+                            ],
+                            "type": "figure"
+                        },
+                        {
+                            "text": "While the results for men are similar in magnitude compared to the results presented in <a href=\"#table7\">Table 7</a>, they change for women. In summary, lowering the cut-off age to 63 reduces the labor supply elasticity for women but does not qualitatively alter the model\u2019s behavioral predictions. The differences are primarily driven by the larger employment base and the weakened selection correction due to lower Z-values in the extended sample. Overall, the model remains robust to this specification change.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "s4-1",
+                    "title": "4.1. Lowering the minimum age",
+                    "type": "section"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "To assess the robustness of our estimation results, we conducted a sensitivity analysis regarding the composition of the estimation sample. Given that the labor supply dynamics and institutional frameworks of self-employed individuals often differ substantially from those of dependent employees, a natural robustness check would involve excluding the self-employed from the sample. While the overall sample size from the SOEP is generally sufficient for robust estimations, dropping the self-employed population reduces the number of available observations with income during retirement by approximately one-third.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "Our sensitivity checks revealed that this substantial reduction in sample size severely compromises the stability of the maximum likelihood estimation. Specifically, omitting these cases leads to a significant loss of variation in both observed working hours and household income structures. As a consequence, the discrete choice framework produces partly implausible model results, characterized by unstable preference parameters and erratic labor supply elasticities that contradict microeconomic theory. For example, the fraction of women with a positive marginal utility from income drops to about 70 percent while the gross hourly wage elasticity for men reaches values that are significantly higher than those found in the literature for working age individuals.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "Overall, the sensitivity analysis conducted demonstrates that omitting self-employed individuals compromises the stability of the model, confirming that their inclusion is essential for the analysis.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "s4-2",
+                    "title": "4.2. Excluding self-employed",
+                    "type": "section"
+                }
+            ],
+            "id": "s4",
+            "title": "4. Sensitivity test",
+            "type": "section"
+        },
+        {
+            "content": [
+                {
+                    "text": "At present, there is no adequate method for simulating working-time decisions of retirees in a detailed manner. Without a structural microsimulation model that realistically captures labor supply decisions at older ages, policy reforms such as the German \u201cactive pension\u201d scheme or comparable concepts cannot be evaluated satisfactorily. The objective of this contribution was therefore to provide an initial assessment of whether, and under which conditions, the standard discrete choice methodology can be applied to the population of retirees. Such a methodological extension is not only relevant for the \u201cactive pension\u201d as a concrete reform of the current German legislation, but is also essential for the rigorous simulation of a wide range of potential reforms aimed at increasing labor supply among retirees.",
+                    "type": "paragraph"
+                },
+                {
+                    "text": "Our analysis demonstrates that transferring the methodology to the group of retirees is, in principle, possible. Both the overall sample size and the variation in working hours observed in the status quo in the SOEP prove to be sufficiently large for robust analyses, and could be further increased by pooling multiple survey years. However, it has to be noted that further sensitivity analysis excluding self-employed individuals was not possible, as the resulting loss of approximately one-third of the cases let to partly implausible results. The model fit, as a measure of estimation quality, is good even without correction parameters. Simulations of hypothetical reform scenarios yield plausible results that are consistent with findings on labor supply responses among the younger working-age population.",
+                    "type": "paragraph"
+                },
+                {
+                    "text": "Although this analysis focuses on German legislation and data, its results are relevant for international researchers dealing with similar issues. This is especially pertinent as the Cross-National Equivalent File provides access to data structures comparable to the German SOEP in countries including the USA (PSID), the UK (BHPS/UKHLS), Canada (SLID), Switzerland (SHP), Japan (JHPS), Korea (KLIPS), and Australia (HILDA).",
+                    "type": "paragraph"
+                },
+                {
+                    "text": "Future research can build on the insights provided by this analysis. A natural next step would be to quantify specific policy reforms in detail. In doing so, several remaining limitations of the methodology should be taken into account, as these could not be fully addressed within the scope of this paper. The first limitation concerns labor market constraints. The methodology applied here infers preference parameters from observed behavior in the status quo and uses these parameters to simulate adjustment responses. However, it is possible that the estimated preference parameters partially capture labor market constraints, for example if individuals are unable to realize their desired working hours due to limited availability of part-time jobs. In the context of employment at older ages, other institutional features, such as restrictions related to prior employment with the same employer, may also affect observed behavior in the status quo. If such constraints are present, adjustment responses to a reform may be underestimated, particularly if the reform simultaneously relaxes labor market constraints. This limitation is not specific to the application of the discrete choice methodology to retirees, but is a general issue inherent to discrete choice labor supply models.",
+                    "type": "paragraph"
+                },
+                {
+                    "text": "The second limitation relates to the joint treatment of self-employed and dependent employees. Future research could examine in greater detail the role of self-employment at older ages, for example, whether individuals switch into forms of pseudo self-employment, and assess whether a distinction between self-employment and dependent employment is necessary and informative. The group of self-employed retirees is not negligible, as a relatively large share of working retirees earns income from self-employment. <a href=\"#bib3\">Bach et al. (2025)</a> report a share of 22% using SOEP data and 35% using Microcensus data. A separate simulation of self-employed and dependent employees at retirement age is challenging because the discrete choice framework requires that not only the observed situation but also all hypothetical alternative choices be consistently defined. This is particularly relevant for previously non-employed individuals, for whom it must be specified which types of employment they could choose from, including, potentially, the choice between dependent employment and self-employment. Furthermore, as noted above, attempting to exclude the self-employment from the estimation sample was unfeasible for the analysis since the resulting loss in observations caused the estimation to yield partially implausible results.",
+                    "type": "paragraph"
+                },
+                {
+                    "text": "Finally, it should be emphasized that we do not simulate retirement entry decisions. In theory, policy reforms may induce individuals to retire earlier or later if they anticipate changes in their future financial situation during retirement. Such considerations affect not only behavioral responses to reforms but also estimation in the status quo. Although the proposed policy does not directly affect retirement entry, since eligibility is restricted to individuals above the statutory retirement age, higher anticipated net income during retirement could nonetheless increase individuals\u2019 willingness to accept benefit reductions associated with early retirement. Moreover, retirement entry decisions may become relevant for future reforms. Such reforms cannot be quantified with the current version of the model. While dynamic microsimulation approaches exist that explicitly model retirement entry decisions, it remains an open question to what extent these approaches can be combined with the labor supply effects analyzed here.",
+                    "type": "paragraph"
+                }
+            ],
+            "id": "s5",
+            "title": "5. Conclusion",
+            "type": "section"
+        },
+        {
+            "id": "footnotes",
+            "title": "Footnotes",
+            "type": "section",
+            "content": [
+                {
+                    "content": [
+                        {
+                            "text": "Compare <a href=\"#bib12\">CDU, CSU, SPD (2025)</a> as well as <a href=\"#bib18\">Deutscher Bundestag (2025)</a>.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "fn1",
+                    "title": "1.",
+                    "type": "section"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "The uncertainty is reflected, for example, in the fact that the government\u2019s bill (<a href=\"#bib18\">Deutscher Bundestag, 2025</a>) assumes an additional 168,000 workers will be activated by the new legislation.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "fn2",
+                    "title": "2.",
+                    "type": "section"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "For the United States, see c.f. <a href=\"#bib10\">Cahill et al. (2015)</a>.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "fn3",
+                    "title": "3.",
+                    "type": "section"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "For theoretical foundations see <a href=\"#bib38\">van Soest (1995)</a> as well as <a href=\"#bib1\">Aaberge and Columbino (2014)</a>.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "fn4",
+                    "title": "4.",
+                    "type": "section"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "Recent analysis conducted with this model can be found in <a href=\"#bib33\">Rebaudo et al. (2025)</a> and <a href=\"#bib11\">Calahorrano et al. (2025)</a>.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "fn5",
+                    "title": "5.",
+                    "type": "section"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "Most notable, income from marginal employment in Germany is completely exempt from taxation.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "fn6",
+                    "title": "6.",
+                    "type": "section"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "Note that the standard retirement age was set at 66 at the time data was collected. An earlier retirement entry subject to actuarial reductions is permitted under Section 36 SGB VI in connection with Section 77 SGB VI. Conversely, exceptionally long-term insured individuals with a contribution history exceeding 45 years are eligible to transition into an unreduced retirement pension at this point, under Section 38 SGB VI.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "fn7",
+                    "title": "7.",
+                    "type": "section"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "We assign individuals with a predicted probability of retirement of more than 50% to the group of retirees.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "fn8",
+                    "title": "8.",
+                    "type": "section"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "For the scenario featuring a 5.5% increase in disposable income, the inclusion of the intensive margin may explain why our estimates are higher than those quantified by <a href=\"#bib8\">Br\u00fcll et al. (2024)</a> who focus exclusively on the extensive margin.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "fn9",
+                    "title": "9.",
+                    "type": "section"
+                }
+            ]
+        }
+    ],
+    "references": [
+        {
+            "articleTitle": "Labor supply responses and welfare effects of tax reforms",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Aaberge, R",
+                        "preferred": "R Aaberge"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Dagsvik, JK",
+                        "preferred": "JK Dagsvik"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Str\u00f8m, S",
+                        "preferred": "S Str\u00f8m"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "1995",
+            "doi": "10.2307/3440547",
+            "id": "bib2",
+            "journal": "The Scandinavian Journal of Economics",
+            "pages": "635",
+            "type": "journal",
+            "volume": "97"
+        },
+        {
+            "authors": [
+                {
+                    "name": {
+                        "index": "Aaberge, R",
+                        "preferred": "R Aaberge"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Columbino, U",
+                        "preferred": "U Columbino"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2014",
+            "details": "167\u2013221, Labour Supply Models, Handbook in Microsimulation Modeling - Contributions to Economic Analysis, Vol, 293, p, 10.1108/S0573-855520140000293006",
+            "id": "bib1",
+            "title": "Handbook in Microsimulation Modeling - Contributions to Economic Analysis",
+            "type": "unknown"
+        },
+        {
+            "authors": [
+                {
+                    "name": {
+                        "index": "Bach, S",
+                        "preferred": "S Bach"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Buslei, H",
+                        "preferred": "H Buslei"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Geyer, J",
+                        "preferred": "J Geyer"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Haan, P",
+                        "preferred": "P Haan"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Pieper, J",
+                        "preferred": "J Pieper"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2025",
+            "details": "(DIW Wochenbericht No. 25)",
+            "id": "bib3",
+            "title": "Aktivrente entlastet vor allem besserverdienende Rentner*innen \u2013 mit unsicheren Besch\u00e4ftigungseffekten",
+            "type": "unknown"
+        },
+        {
+            "articleTitle": "\u201cMaking work pay\u201d in a rationed labor market",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Bargain, O",
+                        "preferred": "O Bargain"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Caliendo, M",
+                        "preferred": "M Caliendo"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Haan, P",
+                        "preferred": "P Haan"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Orsini, K",
+                        "preferred": "K Orsini"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2010",
+            "doi": "10.1007/s00148-008-0220-9",
+            "id": "bib4",
+            "journal": "Journal of Population Economics",
+            "pages": {
+                "first": "323",
+                "last": "351",
+                "range": "323\u2013351"
+            },
+            "type": "journal",
+            "volume": "23"
+        },
+        {
+            "authors": [
+                {
+                    "name": {
+                        "index": "Bl\u00f6mer, M",
+                        "preferred": "M Bl\u00f6mer"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Peichl, A",
+                        "preferred": "A Peichl"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2020",
+            "id": "bib5",
+            "title": "The ifo Tax and Transfer Behavioral Microsimulation Model (ifo Working Paper No. 335)",
+            "type": "unknown"
+        },
+        {
+            "authors": [
+                {
+                    "name": {
+                        "index": "Blundell, R",
+                        "preferred": "R Blundell"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Tetlow, G",
+                        "preferred": "G Tetlow"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "French, E",
+                        "preferred": "E French"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2016",
+            "details": "457\u2013566, Retirement Incentives and Labor Supply, In Handbook of the Economics of Population Aging, Vol, 1, Elsevier, p, 10.1016/bs.hespa.2016.10.001",
+            "id": "bib6",
+            "title": "In Handbook of the Economics of Population Aging",
+            "type": "unknown"
+        },
+        {
+            "articleTitle": "Incentive effects of social security on labor force participation: evidence in Germany and across Europe",
+            "authors": [
+                {
+                    "name": {
+                        "index": "B\u00f6rsch-Supan, A",
+                        "preferred": "A B\u00f6rsch-Supan"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2000",
+            "doi": "10.1016/S0047-2727(99)00110-3",
+            "id": "bib7",
+            "journal": "Journal of Public Economics",
+            "pages": {
+                "first": "25",
+                "last": "49",
+                "range": "25\u201349"
+            },
+            "type": "journal",
+            "volume": "78"
+        },
+        {
+            "articleTitle": "Analyse der Einkommens - und Besch\u00e4ftigungswirkungen einer Einf\u00fchrung des CDU-Konzepts der \"Aktiv-Rente\u201c",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Br\u00fcll, E",
+                        "preferred": "E Br\u00fcll"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Pfeiffer, F",
+                        "preferred": "F Pfeiffer"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Ziebarth, N",
+                        "preferred": "N Ziebarth"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2024",
+            "doi": "10.1515/pwp-2024-0022",
+            "id": "bib8",
+            "journal": "Perspektiven der Wirtschaftspolitik",
+            "pages": {
+                "first": "227",
+                "last": "232",
+                "range": "227\u2013232"
+            },
+            "type": "journal",
+            "volume": "25"
+        },
+        {
+            "authors": [
+                {
+                    "name": {
+                        "index": "Buhlmann, F",
+                        "preferred": "F Buhlmann"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Hebsaker, M",
+                        "preferred": "M Hebsaker"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Kreuz, T",
+                        "preferred": "T Kreuz"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Schmidhaeuser, J",
+                        "preferred": "J Schmidhaeuser"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Siegloch, S",
+                        "preferred": "S Siegloch"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Stichnoth, H",
+                        "preferred": "H Stichnoth"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2022",
+            "id": "bib9",
+            "title": "ZEW-EviSTA: A Microsimulation Model of the German Tax and Transfer System (ZEW Discussion Papers No. 22-026)",
+            "type": "unknown"
+        },
+        {
+            "articleTitle": "Retirement patterns and the macroeconomy, 1992-2010: the prevalence and determinants of bridge jobs, phased retirement, and reentry among three recent cohorts of older americans",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Cahill, KE",
+                        "preferred": "KE Cahill"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Giandrea, MD",
+                        "preferred": "MD Giandrea"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Quinn, JF",
+                        "preferred": "JF Quinn"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2015",
+            "doi": "10.1093/geront/gnt146",
+            "id": "bib10",
+            "journal": "The Gerontologist",
+            "pages": {
+                "first": "384",
+                "last": "403",
+                "range": "384\u2013403"
+            },
+            "pmid": 24318800,
+            "type": "journal",
+            "volume": "55"
+        },
+        {
+            "authors": [
+                {
+                    "name": {
+                        "index": "Calahorrano, L",
+                        "preferred": "L Calahorrano"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Molitor, PH",
+                        "preferred": "PH Molitor"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Rebaudo, M",
+                        "preferred": "M Rebaudo"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2025",
+            "id": "bib11",
+            "title": "Unterst\u00fctzung substanzieller Erwerbst\u00e4tigkeit und partnerschaftlicher Aufgabenteilung durch pauschale finanzielle Anreize - Einzelfallbeispiele und Simulationsrechnungen",
+            "type": "web",
+            "uri": "https://doi.org/10.24406/publica-4056"
+        },
+        {
+            "authors": [
+                {
+                    "name": "CDU, CSU, SPD",
+                    "type": "group"
+                }
+            ],
+            "date": "2025",
+            "id": "bib12",
+            "title": "Verantwortung f\u00fcr Deutschland: Koalitionsvertrag zwischen CDU, CSU und SPD. 21. Legislaturperiode",
+            "type": "unknown"
+        },
+        {
+            "articleTitle": "Return migration and the age profile of retirement among immigrants",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Cobb-Clark, DA",
+                        "preferred": "DA Cobb-Clark"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Stillman, S",
+                        "preferred": "S Stillman"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2013",
+            "doi": "10.1186/2193-9039-2-20",
+            "id": "bib13",
+            "journal": "IZA Journal of Migration",
+            "pages": {
+                "first": "1",
+                "last": "20",
+                "range": "1\u201320"
+            },
+            "type": "journal",
+            "volume": "2"
+        },
+        {
+            "authors": [
+                {
+                    "name": {
+                        "index": "Coile, C",
+                        "preferred": "C Coile"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2024",
+            "details": "Journal of Pension Economics and Finance, 10.1017/S1474747223000215",
+            "id": "bib14",
+            "title": "Social security and retirement around the world: lessons from a long-term collaboration",
+            "type": "unknown"
+        },
+        {
+            "articleTitle": "Behavioural microsimulation modelling for tax policy analysis in Australia: experience and prospects",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Creedy, J",
+                        "preferred": "J Creedy"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Kalb, G",
+                        "preferred": "G Kalb"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2005",
+            "id": "bib15",
+            "journal": "Australian Journal of Labour Economics",
+            "pages": {
+                "first": "73",
+                "last": "110",
+                "range": "73\u2013110"
+            },
+            "type": "journal",
+            "volume": "8"
+        },
+        {
+            "authors": [
+                {
+                    "name": {
+                        "index": "Dagsvik, JK",
+                        "preferred": "JK Dagsvik"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2000",
+            "id": "bib16",
+            "title": "Multinomial Choice and Selectivity (Discussion Paper No. 264)",
+            "type": "unknown"
+        },
+        {
+            "authors": [
+                {
+                    "name": {
+                        "index": "Deschermeier, P",
+                        "preferred": "P Deschermeier"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Sch\u00e4fer, H",
+                        "preferred": "H Sch\u00e4fer"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2024",
+            "id": "bib17",
+            "title": "Die Babyboomer gehen in Rente (IW-Kurzbericht No. 78)",
+            "type": "unknown"
+        },
+        {
+            "authors": [
+                {
+                    "name": "Deutscher Bundestag",
+                    "type": "group"
+                }
+            ],
+            "date": "2025",
+            "details": "Entwurf eines Gesetzes zur steuerlichen F\u00f6rderung von Arbeitnehmerinnen und Arbeitnehmern im Rentenalter (Aktivrentengesetz)",
+            "id": "bib18",
+            "title": "Entwurf eines Gesetzes zur steuerlichen F\u00f6rderung von Arbeitnehmerinnen und Arbeitnehmern im Rentenalter (Aktivrentengesetz)",
+            "type": "unknown"
+        },
+        {
+            "articleTitle": "Long-term care insurance and carers\u2019 labor supply - a structural model",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Geyer, J",
+                        "preferred": "J Geyer"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Korfhage, T",
+                        "preferred": "T Korfhage"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2015",
+            "doi": "10.1002/hec.3200",
+            "id": "bib19",
+            "journal": "Health Economics",
+            "pages": {
+                "first": "1178",
+                "last": "1191",
+                "range": "1178\u20131191"
+            },
+            "pmid": 26033403,
+            "type": "journal",
+            "volume": "24"
+        },
+        {
+            "articleTitle": "The effect of benefit reductions on the retirement age: the heterogeneous response of manual and non\u2010manual workers",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Giesecke, M",
+                        "preferred": "M Giesecke"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2018",
+            "doi": "10.1111/roiw.12257",
+            "id": "bib20",
+            "journal": "Review of Income and Wealth",
+            "pages": {
+                "first": "213",
+                "last": "238",
+                "range": "213\u2013238"
+            },
+            "type": "journal",
+            "volume": "64"
+        },
+        {
+            "authors": [
+                {
+                    "name": {
+                        "index": "Giles, C",
+                        "preferred": "C Giles"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "McCrae, J",
+                        "preferred": "J McCrae"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "1995",
+            "id": "bib21",
+            "title": "TAXBEN: the IFS microsimulation tax and benefit model (IFS Working Paper W95/19)",
+            "type": "unknown"
+        },
+        {
+            "articleTitle": "Deutsches institut f\u00fcr wirtschaftsforschung, sozio-oekonomisches panel, daten der jahre (SOEP-Core, v38, EU Edition)",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Goebel, J",
+                        "preferred": "J Goebel"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Grabka, MM",
+                        "preferred": "MM Grabka"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Liebig, S",
+                        "preferred": "S Liebig"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Schr\u00f6der, C",
+                        "preferred": "C Schr\u00f6der"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Zinn, S",
+                        "preferred": "S Zinn"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Bartels, C",
+                        "preferred": "C Bartels"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Franken, A",
+                        "preferred": "A Franken"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Gerike, M",
+                        "preferred": "M Gerike"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Griese, F",
+                        "preferred": "F Griese"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Halbmeier, C",
+                        "preferred": "C Halbmeier"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Kara, S",
+                        "preferred": "S Kara"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Krause, P",
+                        "preferred": "P Krause"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Liebau, E",
+                        "preferred": "E Liebau"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Nebelin, J",
+                        "preferred": "J Nebelin"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Petrenz, M",
+                        "preferred": "M Petrenz"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Satilmis, S",
+                        "preferred": "S Satilmis"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Siegers, R",
+                        "preferred": "R Siegers"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Steinhauer, HW",
+                        "preferred": "HW Steinhauer"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "S\u00fcttmann, F",
+                        "preferred": "F S\u00fcttmann"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2023",
+            "doi": "10.5684/soep.core.v38eu",
+            "id": "bib22",
+            "journal": "Deutsches Institut F\u00fcr Wirtschaftsforschung",
+            "pages": {
+                "first": "1984",
+                "last": "2021",
+                "range": "1984\u20132021"
+            },
+            "type": "journal"
+        },
+        {
+            "articleTitle": "Can child care policy encourage employment and fertility?",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Haan, P",
+                        "preferred": "P Haan"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Wrohlich, K",
+                        "preferred": "K Wrohlich"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2011",
+            "doi": "10.1016/j.labeco.2010.12.008",
+            "id": "bib24",
+            "journal": "Labour Economics",
+            "pages": {
+                "first": "498",
+                "last": "512",
+                "range": "498\u2013512"
+            },
+            "type": "journal",
+            "volume": "18"
+        },
+        {
+            "articleTitle": "Labor supply and fiscal effects of partial retirement \u2013 The role of entry age and the timing of pension benefits",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Haan, P",
+                        "preferred": "P Haan"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Tolan, S",
+                        "preferred": "S Tolan"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2019",
+            "doi": "10.1016/j.jeoa.2019.01.001",
+            "id": "bib23",
+            "journal": "The Journal of the Economics of Ageing",
+            "pages": "100187",
+            "type": "journal",
+            "volume": "14"
+        },
+        {
+            "articleTitle": "Sample selection bias as a specification error",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Heckman, JJ",
+                        "preferred": "JJ Heckman"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "1979",
+            "doi": "10.2307/1912352",
+            "id": "bib25",
+            "journal": "Econometrica",
+            "pages": "153",
+            "type": "journal",
+            "volume": "47"
+        },
+        {
+            "articleTitle": "Discrete choice models of labour supply, behavioural microsimulation and the Spanish tax reforms",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Labeaga, JM",
+                        "preferred": "JM Labeaga"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Oliver, X",
+                        "preferred": "X Oliver"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Spadaro, A",
+                        "preferred": "A Spadaro"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2008",
+            "doi": "10.1007/s10888-007-9057-9",
+            "id": "bib27",
+            "journal": "The Journal of Economic Inequality",
+            "pages": {
+                "first": "247",
+                "last": "273",
+                "range": "247\u2013273"
+            },
+            "type": "journal",
+            "volume": "6"
+        },
+        {
+            "authors": [
+                {
+                    "name": {
+                        "index": "Lorenz, S",
+                        "preferred": "S Lorenz"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Zwick, T",
+                        "preferred": "T Zwick"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2021",
+            "details": "Journal for Labour Market Research, 55, 10.1186/s12651-021-00304-1",
+            "id": "bib28",
+            "title": "Money also is sunny in a retiree\u2019s world: financial incentives and work after retirement",
+            "type": "unknown"
+        },
+        {
+            "authors": [
+                {
+                    "name": {
+                        "index": "Lumsdaine, R",
+                        "preferred": "R Lumsdaine"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Mitchell, O",
+                        "preferred": "O Mitchell"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "1999",
+            "details": "3261\u20133307, New Developments in the Economic Analysis of Retirement, In Handbook of Labor Economics, Vol, 1, p, 10.1016/S1573-4463(99)30040-7",
+            "id": "bib29",
+            "title": "In Handbook of Labor Economics",
+            "type": "unknown"
+        },
+        {
+            "articleTitle": "Policy variation, labor supply elasticities, and a structural model of retirement",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Manoli, D",
+                        "preferred": "D Manoli"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Mullen, KJ",
+                        "preferred": "KJ Mullen"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Wagner, M",
+                        "preferred": "M Wagner"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2015",
+            "doi": "10.1111/ecin.12207",
+            "id": "bib30",
+            "journal": "Economic Inquiry",
+            "pages": {
+                "first": "1702",
+                "last": "1717",
+                "range": "1702\u20131717"
+            },
+            "pmid": 26472916,
+            "type": "journal",
+            "volume": "53"
+        },
+        {
+            "authors": [
+                {
+                    "name": "OECD",
+                    "type": "group"
+                }
+            ],
+            "date": "2019",
+            "id": "bib31",
+            "title": "Working Better With Age: Ageing and Employment Policies",
+            "type": "web",
+            "uri": "https://doi.org/10.1787/c4d4f66a-en"
+        },
+        {
+            "authors": [
+                {
+                    "name": "OECD",
+                    "type": "group"
+                }
+            ],
+            "bookTitle": "Pensions at a Glance 2025",
+            "date": "2025",
+            "doi": "10.1787/e40274c1-en",
+            "id": "bib32",
+            "publisher": {
+                "name": [
+                    "OECD Publishing"
+                ]
+            },
+            "type": "book"
+        },
+        {
+            "articleTitle": "Willingness to care-financial incentives and caregiving decisions",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Rebaudo, M",
+                        "preferred": "M Rebaudo"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Calahorrano, L",
+                        "preferred": "L Calahorrano"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Hausmann, K",
+                        "preferred": "K Hausmann"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2025",
+            "doi": "10.1002/hec.4918",
+            "id": "bib33",
+            "journal": "Health Economics",
+            "pages": {
+                "first": "442",
+                "last": "455",
+                "range": "442\u2013455"
+            },
+            "pmid": 39580788,
+            "type": "journal",
+            "volume": "34"
+        },
+        {
+            "authors": [
+                {
+                    "name": {
+                        "index": "Romeu Gordo, L",
+                        "preferred": "L Romeu Gordo"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Gundert, S",
+                        "preferred": "S Gundert"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Engstler, H",
+                        "preferred": "H Engstler"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Vogel, C",
+                        "preferred": "C Vogel"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Simonson, J",
+                        "preferred": "J Simonson"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2022",
+            "id": "bib34",
+            "title": "Rentnerinnen und Rentner am Arbeitsmarkt: Erwerbsarbeit im Ruhestand hat vielf\u00e4ltige Gr\u00fcnde - nicht nur finanzielle (IAB-Kurzbericht No. 8/2022)",
+            "type": "web",
+            "uri": "https://doi.org/10.48720/IAB.KB.2208"
+        },
+        {
+            "articleTitle": "Getting the poor to work: three welfare-increasing reforms for a busy Germany",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Rostam-Afschar, D",
+                        "preferred": "D Rostam-Afschar"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Jessen, R",
+                        "preferred": "R Jessen"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Steiner, V",
+                        "preferred": "V Steiner"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2017",
+            "doi": "10.1628/001522117X14864674910065",
+            "id": "bib26",
+            "journal": "FinanzArchiv",
+            "pages": {
+                "first": "1",
+                "last": "41",
+                "range": "1\u201341"
+            },
+            "type": "journal",
+            "volume": "73"
+        },
+        {
+            "authors": [
+                {
+                    "name": {
+                        "index": "Steiner, V",
+                        "preferred": "V Steiner"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Wrohlich, K",
+                        "preferred": "K Wrohlich"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Haan, P",
+                        "preferred": "P Haan"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Geyer, J",
+                        "preferred": "J Geyer"
+                    },
+                    "type": "person"
+                }
+            ],
+            "bookTitle": "Documentation of the Tax-Benefit Microsimulation Model STSM: Version 2012",
+            "date": "2012",
+            "id": "bib35",
+            "pages": "63",
+            "publisher": {
+                "name": [
+                    "Data Documentation, German Institute for Economic Research"
+                ]
+            },
+            "type": "book"
+        },
+        {
+            "articleTitle": "Determinants of (in-)voluntary retirement: a systematic literature review",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Stiemke, P",
+                        "preferred": "P Stiemke"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Hess, M",
+                        "preferred": "M Hess"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2022",
+            "doi": "10.1177/09589287221089465",
+            "id": "bib36",
+            "journal": "Journal of European Social Policy",
+            "pages": {
+                "first": "348",
+                "last": "358",
+                "range": "348\u2013358"
+            },
+            "type": "journal",
+            "volume": "32"
+        },
+        {
+            "articleTitle": "EUROMOD: the European Union tax-benefit microsimulation model",
+            "authors": [
+                {
+                    "name": {
+                        "index": "Sutherland, H",
+                        "preferred": "H Sutherland"
+                    },
+                    "type": "person"
+                },
+                {
+                    "name": {
+                        "index": "Figari, F",
+                        "preferred": "F Figari"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "2013",
+            "doi": "10.34196/ijm.00075",
+            "id": "bib37",
+            "journal": "International Journal of Microsimulation",
+            "pages": {
+                "first": "4",
+                "last": "26",
+                "range": "4\u201326"
+            },
+            "type": "journal",
+            "volume": "6"
+        },
+        {
+            "articleTitle": "Structural models of family labor supply: a discrete choice approach",
+            "authors": [
+                {
+                    "name": {
+                        "index": "van Soest, A",
+                        "preferred": "A van Soest"
+                    },
+                    "type": "person"
+                }
+            ],
+            "date": "1995",
+            "doi": "10.2307/146191",
+            "id": "bib38",
+            "journal": "The Journal of Human Resources",
+            "pages": "63",
+            "type": "journal",
+            "volume": "30"
+        },
+        {
+            "authors": [
+                {
+                    "name": {
+                        "index": "Wise, DA",
+                        "preferred": "DA Wise"
+                    },
+                    "type": "person"
+                }
+            ],
+            "bookTitle": "Social Security Programs and Retirement around the World: The Capacity to Work at Older Ages",
+            "date": "2017",
+            "doi": "10.7208/chicago/9780226442907.001.0001",
+            "id": "bib39",
+            "publisher": {
+                "name": [
+                    "University of Chicago Press"
+                ]
+            },
+            "type": "book"
+        }
+    ],
+    "appendices": [
+        {
+            "content": [
+                {
+                    "content": [
+                        {
+                            "assets": [
+                                {
+                                    "footnotes": [
+                                        {
+                                            "text": [
+                                                {
+                                                    "text": "Authors\u2019 calculations based on SOEP 2020. The sample includes individuals aged 63-76.",
+                                                    "type": "paragraph"
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "id": "A1-T1",
+                                    "label": "Table A1",
+                                    "tables": [
+                                        "<table><thead><tr><th align=\"left\" rowspan=\"2\">Individuals have entered retirement</th><th align=\"center\" colspan=\"3\">Women</th><th align=\"center\" colspan=\"3\">Men</th></tr><tr><th align=\"left\">Coefficient</th><th align=\"left\">Std. Error</th><th align=\"left\">p-Value</th><th align=\"left\">Coefficient</th><th align=\"left\">Std. Error</th><th align=\"left\">p-Value</th></tr></thead><tbody><tr><td align=\"left\">Full-time equivalent</td><td align=\"center\">0.023</td><td align=\"center\">0.007</td><td align=\"center\">0.001</td><td align=\"center\">-0.017</td><td align=\"center\">0.015</td><td align=\"center\">0.254</td></tr><tr><td align=\"left\">Part-time equivalent</td><td align=\"center\">0.048</td><td align=\"center\">0.009</td><td align=\"center\">0.000</td><td align=\"center\">-0.024</td><td align=\"center\">0.026</td><td align=\"center\">0.346</td></tr><tr><td align=\"left\">Age</td><td align=\"center\">11.819</td><td align=\"center\">0.899</td><td align=\"center\">0.000</td><td align=\"center\">10.434</td><td align=\"center\">1.308</td><td align=\"center\">0.000</td></tr><tr><td align=\"left\">Age squared</td><td align=\"center\">-0.082</td><td align=\"center\">0.007</td><td align=\"center\">0.000</td><td align=\"center\">-0.071</td><td align=\"center\">0.010</td><td align=\"center\">0.000</td></tr><tr><td align=\"left\">Married</td><td align=\"center\">-0.040</td><td align=\"center\">0.177</td><td align=\"center\">0.823</td><td align=\"center\">0.020</td><td align=\"center\">0.202</td><td align=\"center\">0.921</td></tr><tr><td align=\"left\">Disability</td><td align=\"center\">2.053</td><td align=\"center\">0.280</td><td align=\"center\">0.000</td><td align=\"center\">1.862</td><td align=\"center\">0.249</td><td align=\"center\">0.000</td></tr><tr><td align=\"left\">Health</td><td align=\"center\">0.287</td><td align=\"center\">0.168</td><td align=\"center\">0.088</td><td align=\"center\">-0.092</td><td align=\"center\">0.186</td><td align=\"center\">0.621</td></tr><tr><td align=\"left\">Migration background</td><td align=\"center\">-1.025</td><td align=\"center\">0.253</td><td align=\"center\">0.000</td><td align=\"center\">-1.546</td><td align=\"center\">0.260</td><td align=\"center\">0.000</td></tr><tr><td align=\"left\">East Germany</td><td align=\"center\">0.766</td><td align=\"center\">0.194</td><td align=\"center\">0.000</td><td align=\"center\">0.322</td><td align=\"center\">0.189</td><td align=\"center\">0.088</td></tr><tr><td align=\"left\">Education</td><td align=\"center\">-0.136</td><td align=\"center\">0.171</td><td align=\"center\">0.425</td><td align=\"center\">-1.073</td><td align=\"center\">0.192</td><td align=\"center\">0.000</td></tr><tr><td align=\"left\">Home ownership</td><td align=\"center\">0.443</td><td align=\"center\">0.175</td><td align=\"center\">0.011</td><td align=\"center\">0.517</td><td align=\"center\">0.202</td><td align=\"center\">0.011</td></tr><tr><td align=\"left\">Constant</td><td align=\"center\">-423.628</td><td align=\"center\">30.996</td><td align=\"center\">0.000</td><td align=\"center\">-376.472</td><td align=\"center\">44.189</td><td align=\"center\">0.000</td></tr><tr><td align=\"left\">Observations</td><td align=\"center\">2,168</td><td align=\"left\"/><td align=\"left\"/><td align=\"center\">2,108</td><td align=\"left\"/><td align=\"left\"/></tr><tr><td align=\"left\">Pseudo R2</td><td align=\"center\">0.5136</td><td align=\"left\"/><td align=\"left\"/><td align=\"center\">0.5571</td><td align=\"left\"/><td align=\"left\"/></tr><tr><td align=\"left\">AIC</td><td align=\"center\">1,076</td><td align=\"left\"/><td align=\"left\"/><td align=\"center\">929</td><td align=\"left\"/><td align=\"left\"/></tr></tbody></table>"
+                                    ],
+                                    "title": "Regression Results Retirement Probability \u2013 Logit Regression",
+                                    "type": "table"
+                                }
+                            ],
+                            "type": "figure"
+                        },
+                        {
+                            "text": "This section discusses the regression results of the logit regression where the probability that an individual has entered retirement is estimated. The regression results can be found in <a href=\"#A1-T1\">Table A1</a>.",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "The dependent variable is a binary variable equal to one if the individual has entered retirement and zero otherwise. The individual\u2019s age is the strongest predictor for men and women. To capture nonlinear effects, we included age and age squared in our regression. Both variables are highly significant. Age plays an important role, since retirement entry is tied on certain age thresholds. Full-time equivalent and part-time equivalent are working experience for full-time employment and working experience for part-time employment. These variables are used as a proxy for the pension income, as the pension income is not defined for non-retired individuals in the sample. Both variables are highly significant for women and positive, but not for men. The variable migration background is equal to one, if a person has a direct or indirect migration background and is highly significant for both genders. Its sign is negative, indicating that a migration background decreases the probability of being retired. A mechanism for this result could be that some of the migrants return to their country of origin after or close to retirement and hence are no longer included in our sample (<a href=\"#bib13\">Cobb-Clark and Stillman, 2013</a>). Another highly significant variable is disability, which is positive, indicating that a disability increases the probability of being retired. This is plausible, since a disability makes it easier to enter early retirement. The variable education is equal to one if the individual has tertiary education. This variable is negative, but only significant for men. This indicates that a higher education level decreases the probability of entering retirement for men. To capture individuals\u2019 wealth, we included a variable indicating if the individual owns a home. For both genders the variable is statistically significant and positive, indicating that home ownership increases the probability of being retired. This is plausible, since wealthier people have the financial means to enter retirement earlier.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "s9-1",
+                    "title": "A.1 Regression Results of the Logit Regression in the First Step",
+                    "type": "section"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "This section of the appendix derives the selection-corrected likelihood formula, which is estimated in section 3.3. We apply a simplified version of the estimation procedure of <a href=\"#bib16\">Dagsvik (2000)</a> by firstly estimating the probability that a person is not retired. Then we use the estimated probabilities and the first order approximation given by Corollary 2 of <a href=\"#bib16\">Dagsvik (2000)</a> and insert them into the stage-two likelihood, which yields a standard conditional logit with additional regressors. The first-order approximation is appropriate for moderate values of <math alttext=\"\\theta _{j}\" id=\"inf28\"><msub><mrow><mi>\u03b8</mi></mrow><mrow><mi>j</mi></mrow></msub></math>, our estimates fall well within this range (see <a href=\"#table4\">Table 4</a> and <a href=\"#A1-T2\">Table A2</a>).",
+                            "type": "paragraph"
+                        },
+                        {
+                            "text": "Let <math alttext=\"Q_{rj}^{i}\" id=\"inf29\"><msubsup><mrow><mi>Q</mi></mrow><mrow><mi>r</mi><mi>j</mi></mrow><mrow><mi>i</mi></mrow></msubsup></math> denote the probability that an individual <i>i</i> who has chosen alternative <i>r</i> in stage one (retiring or not retiring) selects working-time category <i>j</i> in stage two. By Proposition 2 in <a href=\"#bib16\">Dagsvik (2000)</a> <math alttext=\"Q_{rj}^{i}\" id=\"inf30\"><msubsup><mrow><mi>Q</mi></mrow><mrow><mi>r</mi><mi>j</mi></mrow><mrow><mi>i</mi></mrow></msubsup></math> takes the following form:",
+                            "type": "paragraph"
+                        },
+                        {
+                            "id": "E3",
+                            "label": "(3)",
+                            "mathml": "<math><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>Q</mi><mrow><mi>r</mi><mi>j</mi></mrow><mrow><mi>i</mi></mrow></msubsup><mrow><mtext>\u00a0</mtext></mrow><mo>=</mo><mrow><mtext>\u00a0</mtext></mrow><mi>E</mi><mrow><mo>(</mo><mfrac><mrow><mi>e</mi><mi>x</mi><mi>p</mi><mrow><mo>(</mo><mrow><msub><mi>V</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>+</mo><msub><mi>\u03b8</mi><mrow><mi>r</mi><mi>j</mi></mrow></msub><msubsup><mi>\u03be</mi><mrow><mi>r</mi></mrow><mrow><mi>i</mi></mrow></msubsup></mrow><mo>)</mo></mrow></mrow><mrow><munderover><mo>\u2211</mo><mrow><mi>l</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>K</mi></mrow></munderover><mi>e</mi><mi>x</mi><mi>p</mi><mrow><mo>(</mo><mrow><msub><mi>V</mi><mrow><mi>i</mi><mi>l</mi></mrow></msub><mo>+</mo><msub><mi>\u03b8</mi><mrow><mi>r</mi><mi>l</mi></mrow></msub><msubsup><mi>\u03be</mi><mrow><mi>r</mi></mrow><mrow><mi>i</mi></mrow></msubsup></mrow><mo>)</mo></mrow></mrow></mfrac><mo>)</mo></mrow><mrow><mtext>\u00a0</mtext></mrow><mo>,</mo></mstyle></mstyle></mrow></mstyle></math>",
+                            "type": "mathml"
+                        },
+                        {
+                            "text": "where <math alttext=\"V_{ij}\" id=\"inf31\"><msub><mrow><mi>V</mi></mrow><mrow><mi>i</mi><mi>j</mi></mrow></msub></math> is the utility of individual <i>i</i> for choosing working-time category <i>j</i>, <math alttext=\"\\theta _{rj}\" id=\"inf32\"><msub><mrow><mi>\u03b8</mi></mrow><mrow><mi>r</mi><mi>j</mi></mrow></msub></math> are selection parameters and <math alttext=\"\\xi _{r}^{i}\" id=\"inf33\"><msubsup><mrow><mi>\u03be</mi></mrow><mrow><mi>r</mi></mrow><mrow><mi>i</mi></mrow></msubsup></math> is a random variable whose distribution depends on the probability that retirement is not chosen, <math alttext=\"P_{1}^{i}\" id=\"inf34\"><msubsup><mrow><mi>P</mi></mrow><mrow><mn>1</mn></mrow><mrow><mi>i</mi></mrow></msubsup></math> (<a href=\"#bib16\">Dagsvik, 2000</a>, Eq. 3.13). <i>K</i> is the number of working time categories available in stage two. In his Corollary 2, <a href=\"#bib16\">Dagsvik (2000)</a> provides a first-order Taylor approximation of <a href=\"#E3\">Equation 3</a>:",
+                            "type": "paragraph"
+                        },
+                        {
+                            "id": "E4",
+                            "label": "(4)",
+                            "mathml": "<math><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>Q</mi><mrow><mi>r</mi><mi>j</mi></mrow><mrow><mi>i</mi></mrow></msubsup><mrow><mtext>\u00a0</mtext></mrow><mo>\u2248</mo><mrow><mtext>\u00a0</mtext></mrow><mfrac><mrow><mi>e</mi><mi>x</mi><mi>p</mi><mrow><mo>(</mo><mrow><msub><mi>V</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>+</mo><msub><mi>\u03b8</mi><mrow><mi>r</mi><mi>j</mi></mrow></msub><msup><mi>Z</mi><mrow><mi>i</mi></mrow></msup></mrow><mo>)</mo></mrow></mrow><mrow><munderover><mo>\u2211</mo><mrow><mi>l</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>K</mi></mrow></munderover><mi>e</mi><mi>x</mi><mi>p</mi><mrow><mo>(</mo><mrow><msub><mi>V</mi><mrow><mi>i</mi><mi>l</mi></mrow></msub><mo>+</mo><msub><mi>\u03b8</mi><mrow><mi>r</mi><mi>l</mi></mrow></msub><msup><mi>Z</mi><mrow><mi>i</mi></mrow></msup></mrow><mo>)</mo></mrow></mrow></mfrac><mo>,</mo><mrow><mtext>\u00a0</mtext></mrow><mrow><mtext>\u00a0</mtext></mrow><mrow><mtext>\u00a0</mtext></mrow><mrow><mtext>\u00a0</mtext></mrow><mrow><mtext>\u00a0</mtext></mrow><mrow><mtext>\u00a0</mtext></mrow><mrow><mtext>\u00a0</mtext></mrow><mrow><mtext>\u00a0</mtext></mrow><mi>w</mi><mi>h</mi><mi>e</mi><mi>r</mi><mi>e</mi><mrow><mtext>\u00a0</mtext></mrow><msup><mi>Z</mi><mrow><mi>i</mi></mrow></msup><mo>=</mo><mo>\u2212</mo><mfrac><mrow><mrow><mi mathvariant=\"normal\">l</mi></mrow><mrow><mi mathvariant=\"normal\">o</mi></mrow><mrow><mi mathvariant=\"normal\">g</mi></mrow><mrow><mtext>\u00a0</mtext></mrow><msubsup><mi>P</mi><mrow><mn>1</mn></mrow><mrow><mi>i</mi></mrow></msubsup></mrow><mrow><mn>1</mn><mo>\u2212</mo><msubsup><mi>P</mi><mrow><mn>1</mn></mrow><mrow><mi>i</mi></mrow></msubsup></mrow></mfrac><mo>.</mo></mstyle></mstyle></mrow></mstyle></math>",
+                            "type": "mathml"
+                        },
+                        {
+                            "text": "To apply <a href=\"#E4\">Equation 4</a> to our sample, we firstly replace the choice probability <math alttext=\"\\mathrm{\\ }P_{1}^{i}\" id=\"inf35\"><msubsup><mrow><mi mathvariant=\"normal\"> </mi><mi>P</mi></mrow><mrow><mn>1</mn></mrow><mrow><mi>i</mi></mrow></msubsup></math> by its estimate <math id=\"inf36\"><mstyle><mrow><mstyle displaystyle=\"false\"><msubsup><mrow><mover><mi>P</mi><mo stretchy=\"false\">^</mo></mover></mrow><mrow><mn>1</mn></mrow><mrow><mi>i</mi></mrow></msubsup></mstyle></mrow></mstyle></math>, estimated with a logit regression. Since all individuals in the stage two sample are retirees (j = 2 for all i) and we have K = 4 working-time categories, we obtain:",
+                            "type": "paragraph"
+                        },
+                        {
+                            "id": "E5",
+                            "label": "(5)",
+                            "mathml": "<math><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>Q</mi><mrow><mn>2</mn><mrow><mi mathvariant=\"normal\">j</mi></mrow></mrow><mrow><mi>i</mi></mrow></msubsup><mrow><mtext>\u00a0</mtext></mrow><mo>\u2248</mo><mrow><mtext>\u00a0</mtext></mrow><mfrac><mrow><mi>e</mi><mi>x</mi><mi>p</mi><mrow><mo>(</mo><mrow><msub><mi>V</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>+</mo><msub><mi>\u03b8</mi><mrow><mn>2</mn><mi>j</mi></mrow></msub><msup><mi>Z</mi><mrow><mi>i</mi></mrow></msup></mrow><mo>)</mo></mrow></mrow><mrow><munderover><mo>\u2211</mo><mrow><mi>l</mi><mo>=</mo><mn>1</mn></mrow><mrow><mn>4</mn></mrow></munderover><mi>e</mi><mi>x</mi><mi>p</mi><mrow><mo>(</mo><mrow><msub><mi>V</mi><mrow><mi>i</mi><mi>l</mi></mrow></msub><mo>+</mo><msub><mi>\u03b8</mi><mrow><mn>2</mn><mi>l</mi></mrow></msub><msup><mi>Z</mi><mrow><mi>i</mi></mrow></msup></mrow><mo>)</mo></mrow></mrow></mfrac><mo>.</mo></mstyle></mstyle></mrow></mstyle></math>",
+                            "type": "mathml"
+                        },
+                        {
+                            "text": "In the next step we insert <a href=\"#E5\">Equation 5</a> into the stage two log-likelihood (<a href=\"#bib16\">Dagsvik, 2000</a>, Eq. 3.19), which reduces to",
+                            "type": "paragraph"
+                        },
+                        {
+                            "label": "(6)",
+                            "mathml": "<math><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>\u2113</mi><mrow><mo>\u2217</mo></mrow></msup><mo>=</mo><munder><mo>\u2211</mo><mi>i</mi></munder><munderover><mo movablelimits=\"false\">\u2211</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mrow><mn>4</mn></mrow></munderover><msubsup><mi>Y</mi><mrow><mi>j</mi></mrow><mrow><mi>i</mi></mrow></msubsup><mtext>\u00a0</mtext><mi>l</mi><mi>o</mi><mi>g</mi><mtext>\u00a0</mtext><msubsup><mi>Q</mi><mrow><mn>2</mn><mi>j</mi></mrow><mrow><mi>i</mi></mrow></msubsup><mtext>\u00a0</mtext><mo>=</mo><munder><mo>\u2211</mo><mi>i</mi></munder><munderover><mo movablelimits=\"false\">\u2211</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mrow><mn>4</mn></mrow></munderover><msubsup><mi>Y</mi><mrow><mi>j</mi></mrow><mrow><mi>i</mi></mrow></msubsup><mtext>\u00a0</mtext><mi>l</mi><mi>o</mi><mi>g</mi><mfrac><mrow><mi>e</mi><mi>x</mi><mi>p</mi><mrow><mo>(</mo><msub><mi>W</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>)</mo></mrow></mrow><mrow><munderover><mo>\u2211</mo><mrow><mi>l</mi><mo>=</mo><mn>1</mn></mrow><mrow><mn>4</mn></mrow></munderover><mi>e</mi><mi>x</mi><mi>p</mi><mrow><mo>(</mo><msub><mi>W</mi><mrow><mi>i</mi><mi>l</mi></mrow></msub><mo>)</mo></mrow></mrow></mfrac><mo>,</mo></mstyle></mstyle></mrow></mstyle></math>",
+                            "type": "mathml"
+                        },
+                        {
+                            "text": "where <math alttext=\"\\mathrm{Y}_{\\mathrm{j}}^{\\mathrm{i}}=1\" id=\"inf37\"><msubsup><mrow><mi mathvariant=\"normal\">Y</mi></mrow><mrow><mi mathvariant=\"normal\">j</mi></mrow><mrow><mi mathvariant=\"normal\">i</mi></mrow></msubsup><mo>=</mo><mn>1</mn></math> if individual <i>i</i> has chosen category <i>j</i>, and",
+                            "type": "paragraph"
+                        },
+                        {
+                            "label": "(7)",
+                            "mathml": "<math><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>W</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><msub><mi>V</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mrow><mtext>\u00a0</mtext></mrow><mo>+</mo><msub><mi>\u03b8</mi><mrow><mn>2</mn><mrow><mi mathvariant=\"normal\">j</mi></mrow></mrow></msub><msup><mi>Z</mi><mrow><mi>i</mi></mrow></msup><mo>.</mo><mrow><mtext>\u00a0</mtext></mrow></mstyle></mrow></mstyle></math>",
+                            "type": "mathml"
+                        },
+                        {
+                            "text": "Expression 6 is the standard conditional logit log-likelihood with an extended linear term. Since <math alttext=\"\\theta _{21}=0\" id=\"inf38\"><msub><mrow><mi>\u03b8</mi></mrow><mrow><mn>21</mn></mrow></msub><mo>=</mo><mn>0</mn></math> (reference category: non-employment), the correction term vanishes for <i>j</i> = 1. For <i>j</i> = 2,3,4, the term <math alttext=\"\\theta _{2j}Z^{i}\" id=\"inf39\"><msub><mrow><mi>\u03b8</mi></mrow><mrow><mn>2</mn><mi>j</mi></mrow></msub><msup><mrow><mi>Z</mi></mrow><mrow><mi>i</mi></mrow></msup></math> is operationalized by including the regressors <math id=\"inf40\"><mstyle><mrow><mstyle displaystyle=\"false\"><msup><mi>Z</mi><mrow><mi>i</mi></mrow></msup><mi>x</mi><msub><mrow><mn mathvariant=\"double-struck\">1</mn></mrow><mrow><mi>k</mi></mrow></msub><mrow><mo>(</mo><mrow><mi>k</mi><mtext>\u00a0</mtext><mo>=</mo><mtext>\u00a0</mtext><mi>j</mi></mrow><mo>)</mo></mrow><mrow><mtext>\u00a0</mtext></mrow><mrow><mtext>\u00a0</mtext></mrow></mstyle></mrow></mstyle></math> for <i>j</i> = 2,3,4, where <math id=\"inf41\"><mstyle><mrow><mstyle displaystyle=\"false\"><msub><mrow><mn mathvariant=\"double-struck\">1</mn></mrow><mrow><mi>k</mi></mrow></msub></mstyle></mrow></mstyle></math> is the indicator function.",
+                            "type": "paragraph"
+                        }
+                    ],
+                    "id": "s9-2",
+                    "title": "A.2 <b>Derivation of the Selection-Corrected Likelihood</b>",
+                    "type": "section"
+                },
+                {
+                    "content": [
+                        {
+                            "assets": [
+                                {
+                                    "footnotes": [
+                                        {
+                                            "text": [
+                                                {
+                                                    "text": "Authors\u2019 calculations based on SOEP 2020. Sample includes individuals aged 63\u201376 receiving a statutory pension.",
+                                                    "type": "paragraph"
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "id": "A1-T2",
+                                    "label": "Table A2",
+                                    "tables": [
+                                        "<table><thead><tr><th align=\"left\">Working-time category</th><th align=\"left\"/><th align=\"left\"/><th align=\"left\"/><th align=\"left\"/><th align=\"left\"/><th align=\"left\"/></tr></thead><tbody><tr><td align=\"left\"/><td align=\"center\" colspan=\"3\"><b>Women</b></td><td align=\"center\" colspan=\"3\"><b>Men</b></td></tr><tr><td align=\"left\"/><td align=\"center\"><b>Coefficient</b></td><td align=\"center\"><b>Std. Error</b></td><td align=\"center\"><b>p-Value</b></td><td align=\"center\"><b>Coefficient</b></td><td align=\"center\"><b>Std. Error</b></td><td align=\"center\"><b>p-Value</b></td></tr><tr><td align=\"left\">Income</td><td align=\"center\">0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.112</td><td align=\"center\">0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.001</td></tr><tr><td align=\"left\">Leisure</td><td align=\"center\">-3.135</td><td align=\"center\">2.379</td><td align=\"center\">0.188</td><td align=\"center\">0.476</td><td align=\"center\">1.531</td><td align=\"center\">0.756</td></tr><tr><td align=\"left\">Income squared</td><td align=\"center\">0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.576</td><td align=\"center\">-0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.005</td></tr><tr><td align=\"left\">Income x Leisure</td><td align=\"center\">-0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.805</td><td align=\"center\">0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.353</td></tr><tr><td align=\"left\">Leisure squared</td><td align=\"center\">0.003</td><td align=\"center\">0.001</td><td align=\"center\">0.000</td><td align=\"center\">0.005</td><td align=\"center\">0.001</td><td align=\"center\">0.000</td></tr><tr><td align=\"left\">Leisure x Age</td><td align=\"center\">0.070</td><td align=\"center\">0.069</td><td align=\"center\">0.306</td><td align=\"center\">-0.030</td><td align=\"center\">0.044</td><td align=\"center\">0.490</td></tr><tr><td align=\"left\">Leisure x Age squared</td><td align=\"center\">-0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.411</td><td align=\"center\">0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.471</td></tr><tr><td align=\"left\">Leisure x Caregiving</td><td align=\"center\">0.041</td><td align=\"center\">0.033</td><td align=\"center\">0.205</td><td align=\"center\">-0.018</td><td align=\"center\">0.018</td><td align=\"center\">0.325</td></tr><tr><td align=\"left\">Leisure x Childcare</td><td align=\"center\">0.022</td><td align=\"center\">0.012</td><td align=\"center\">0.067</td><td align=\"center\">0.018</td><td align=\"center\">0.011</td><td align=\"center\">0.104</td></tr><tr><td align=\"left\">Leisure x Health</td><td align=\"center\">-0.024</td><td align=\"center\">0.007</td><td align=\"center\">0.001</td><td align=\"center\">-0.024</td><td align=\"center\">0.006</td><td align=\"center\">0.000</td></tr><tr><td align=\"left\">Income x East Germany</td><td align=\"center\">-0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.026</td><td align=\"center\">0.000</td><td align=\"center\">0.000</td><td align=\"center\">0.847</td></tr><tr><td align=\"left\">Transfer receipt</td><td align=\"center\">-0.444</td><td align=\"center\">0.347</td><td align=\"center\">0.201</td><td align=\"center\">0.239</td><td align=\"center\">0.352</td><td align=\"center\">0.497</td></tr><tr><td align=\"left\">Z2</td><td align=\"center\">-0.043</td><td align=\"center\">0.077</td><td align=\"center\">0.575</td><td align=\"center\">-0.146</td><td align=\"center\">0.063</td><td align=\"center\">0.022</td></tr><tr><td align=\"left\">Z3</td><td align=\"center\">0.306</td><td align=\"center\">0.141</td><td align=\"center\">0.030</td><td align=\"center\">-0.133</td><td align=\"center\">0.109</td><td align=\"center\">0.223</td></tr><tr><td align=\"left\">Z4</td><td align=\"center\">0.352</td><td align=\"center\">0.281</td><td align=\"center\">0.209</td><td align=\"center\">-0.614</td><td align=\"center\">0.188</td><td align=\"center\">0.001</td></tr><tr><td align=\"left\">Observations</td><td align=\"center\">4,680</td><td align=\"left\"/><td align=\"left\"/><td align=\"center\">4,052</td><td align=\"left\"/><td align=\"left\"/></tr><tr><td align=\"left\">Pseudo R2</td><td align=\"center\">0.5217</td><td align=\"left\"/><td align=\"left\"/><td align=\"center\">0.4096</td><td align=\"left\"/><td align=\"left\"/></tr><tr><td align=\"left\">AIC</td><td align=\"center\">1,582</td><td align=\"left\"/><td align=\"left\"/><td align=\"center\">1,686</td><td align=\"left\"/><td align=\"left\"/></tr><tr><td align=\"left\">P-value Wald-test for the Z-variables</td><td align=\"center\">0.000</td><td align=\"left\"/><td align=\"left\"/><td align=\"center\">0.000</td><td align=\"left\"/><td align=\"left\"/></tr></tbody></table>"
+                                    ],
+                                    "title": "Regression Results Lower Minimum Age of Sample to 63",
+                                    "type": "table"
+                                }
+                            ],
+                            "type": "figure"
+                        }
+                    ],
+                    "id": "s9-3",
+                    "title": "A.3 Regression Results for the Extended Sample",
+                    "type": "section"
+                }
+            ],
+            "id": "A1",
+            "title": "Appendix A"
+        }
+    ],
+    "acknowledgements": [
+        {
+            "text": "The authors thank participants at the 10<sup>th</sup> World Congress of the International Microsimulation Association at the UCLouvain Saint-Louis in Bruxelles in 2026, where the paper was presented. The authors also thank two anonymous referees for their comments. All errors remain by the authors.",
+            "type": "paragraph"
+        }
+    ],
+    "-meta": {
+        "patched": true
+    },
+    "stage": "published"
+}

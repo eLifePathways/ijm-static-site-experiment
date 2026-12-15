@@ -109,6 +109,7 @@ const issuesCollection = defineCollection({
   schema: z.object({
     id: z.string(),
     title: z.string(),
+    summary: z.array(paragraphSchema).optional(),
     published: z.string(),
     content: z.array(z.string()),
   }),
