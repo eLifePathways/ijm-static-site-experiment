@@ -19,7 +19,7 @@ interface Props {
 }
 
 const { issue } = Astro.props;
-const { title, published, content: articleIds } = issue.data;
+const { title, summary, published, content: articleIds } = issue.data;
 
 const allArticles = await getAllArticles();
 const issueArticles = articleIds
@@ -34,6 +34,9 @@ const issueArticles = articleIds
       <a class="issue-meta__type" href="/collections">Issue</a>
       <time datetime={published}>{formatShortDate(published)}</time>
     </p>
+    {summary && summary.length > 0 && (
+      summary.map((p) => <p class="issue-summary" set:html={p.text} /> )
+    )}
     <ol class="teaser-list">
       {issueArticles.map((article) => <ArticleTeaser article={article} />)}
     </ol>
