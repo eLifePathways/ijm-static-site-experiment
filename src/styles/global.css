@@ -107,6 +107,18 @@ h6 {
   }
 }
 
+/* A top-level section with no supplied title (the data's "Main text"
+   placeholder — see suppliedSectionTitle) renders as a plain <div>: it keeps
+   the collapsible sections' dividing border so it lines up with its siblings,
+   but has no top padding. */
+.article-section--untitled {
+  border-block-start: 1px solid var(--color-border);
+
+  > .article-section__body {
+    margin-block-start: var(--space-m);
+  }
+}
+
 .teaser-list {
   list-style: none;
   padding: 0;

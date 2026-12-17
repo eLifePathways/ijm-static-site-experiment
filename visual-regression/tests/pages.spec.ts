@@ -16,6 +16,9 @@ const PAGES = [
   { path: '/articles/00003', name: 'article-00003' },
   // 2024 article: MathML equations with labels.
   { path: '/articles/00327', name: 'article-00327' },
+  // Single body section with no supplied title ("Main text"), rendered as an
+  // untitled, non-collapsible section.
+  { path: '/articles/00006', name: 'article-00006' },
 ];
 
 for (const spec of PAGES) {

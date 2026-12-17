@@ -10,6 +10,7 @@ import ReferenceList from '@/components/article/ReferenceList.astro';
 import DublinCoreMeta from '@/components/article/DublinCoreMeta.astro';
 import HighwireMeta from '@/components/article/HighwireMeta.astro';
 import { articleHasFiguresOrTables } from '@/utils/figuresAndData';
+import { suppliedSectionTitle } from '@/utils/articleContent';
 import 'photoswipe/style.css';
 
 export async function getStaticPaths() {
@@ -37,7 +38,7 @@ const refs = (references ?? []) as any[];
 const tocItems = [
   { id: 'abstract', title: 'Abstract' },
   ...bodyNodes
-    .filter((node) => node.type === 'section' && node.title && node.id)
+    .filter((node) => node.type === 'section' && suppliedSectionTitle(node.title) && node.id)
     .map((node) => ({ id: node.id as string, title: node.title as string })),
   ...appendixNodes
     .filter((node) => node.title && node.id)

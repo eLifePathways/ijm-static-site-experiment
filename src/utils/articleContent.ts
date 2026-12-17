@@ -221,3 +221,16 @@ export function buildRIS(article: CitableArticle): string {
 
   return lines.join('\r\n');
 }
+
+// The upstream article data has no "no heading" state for a body section:
+// when the source supplies no title, the section arrives titled "Main text"
+// (always the first, `s0`, section). Treat that placeholder like a missing
+// title so the section renders without a heading — returns the title to show,
+// or undefined when there isn't a real one.
+export const PLACEHOLDER_SECTION_TITLE = 'Main text';
+
+export function suppliedSectionTitle(title: unknown): string | undefined {
+  if (typeof title !== 'string') return undefined;
+  const trimmed = title.trim();
+  return trimmed && trimmed !== PLACEHOLDER_SECTION_TITLE ? title : undefined;
+}

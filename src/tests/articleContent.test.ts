@@ -9,6 +9,7 @@ import {
   uniqueAffiliations,
   formatLongDate,
   formatShortDate,
+  suppliedSectionTitle,
 } from '@/utils/articleContent';
 
 const person = (preferred: string, index: string) => ({
@@ -203,5 +204,24 @@ describe('convertInlineFormatting', () => {
     it('decodes HTML entities', () => {
       expect(convertInlineFormatting('A &amp; B &lt;C&gt;', 'ris')).toBe('A & B <C>');
     });
+  });
+});
+
+describe('suppliedSectionTitle', () => {
+  it('returns a real title unchanged', () => {
+    expect(suppliedSectionTitle('Introduction')).toBe('Introduction');
+    expect(suppliedSectionTitle('<i>Main</i> results')).toBe('<i>Main</i> results');
+  });
+
+  it('treats the "Main text" placeholder as no title', () => {
+    expect(suppliedSectionTitle('Main text')).toBeUndefined();
+    expect(suppliedSectionTitle(' Main text ')).toBeUndefined();
+  });
+
+  it('treats missing, empty or non-string titles as no title', () => {
+    expect(suppliedSectionTitle(undefined)).toBeUndefined();
+    expect(suppliedSectionTitle('')).toBeUndefined();
+    expect(suppliedSectionTitle('   ')).toBeUndefined();
+    expect(suppliedSectionTitle(null)).toBeUndefined();
   });
 });

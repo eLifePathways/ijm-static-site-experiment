@@ -2,6 +2,7 @@
 import ArticleFigure from './ArticleFigure.astro';
 import BodyNode from './BodyNode.astro';
 import { resolveFigureImage } from '@/utils/images';
+import { suppliedSectionTitle } from '@/utils/articleContent';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type AnyNode = Record<string, any>;
@@ -20,7 +21,14 @@ const HeadingTag = `h${headingLevel}` as const;
 // just {content, id, title} — so this also matches untyped section-shaped
 // nodes, not just type === 'section'.
 const isSectionShaped = type === 'section' || (!type && !!node.content?.length);
-const isCollapsibleSection = isSectionShaped && depth === 2 && !!node.title;
+const isTopLevelSection = isSectionShaped && depth === 2;
+// "Main text" is the data's stand-in for "no title supplied" — see
+// suppliedSectionTitle. A top-level section without a real title renders as a
+// plain <div> (.article-section--untitled): no heading, no <summary>, nothing
+// to collapse, but the same top border as its collapsible siblings.
+const sectionTitle = isTopLevelSection ? suppliedSectionTitle(node.title) : node.title;
+const isCollapsibleSection = isTopLevelSection && !!sectionTitle;
+const isUntitledTopLevelSection = isTopLevelSection && !sectionTitle;
 
 // Pre-cast children arrays in frontmatter to avoid TS generics in template
 const sectionChildren: AnyNode[] = isSectionShaped ? node.content ?? [] : [];
@@ -44,7 +52,7 @@ if (type === 'image' && !resolvedImage) {
     default */}
 {isCollapsibleSection && (
   <details id={node.id || undefined} class="article-section article-section--collapsible" open>
-    <summary><HeadingTag set:html={node.title} /></summary>
+    <summary><HeadingTag set:html={sectionTitle} /></summary>
     <div class="article-section__body">
       {sectionChildren.map((child) => (
         <BodyNode node={child} depth={depth + 1} articleId={articleId} />
@@ -53,8 +61,19 @@ if (type === 'image' && !resolvedImage) {
   </details>
 )}
 
+{/* Top-level section with no supplied title — same classes, no accordion */}
+{isUntitledTopLevelSection && (
+  <div id={node.id || undefined} class="article-section article-section--untitled">
+    <div class="article-section__body">
+      {sectionChildren.map((child) => (
+        <BodyNode node={child} depth={depth + 1} articleId={articleId} />
+      ))}
+    </div>
+  </div>
+)}
+
 {/* Section */}
-{!isCollapsibleSection && isSectionShaped && (
+{!isTopLevelSection && isSectionShaped && (
   <section id={node.id || undefined} class="article-section">
     {node.title && <HeadingTag set:html={node.title} />}
     {sectionChildren.map((child) => (
