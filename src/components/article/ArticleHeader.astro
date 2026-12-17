@@ -1,7 +1,7 @@
 ---
 import { getAllIssues } from '@/utils/content';
 import { articleTypeLabel, issueSlug } from '@/utils/slugs';
-import { resolvePdfPath, formatAuthorList, formatCiteAsAuthors, uniqueAffiliations, formatShortDate } from '@/utils/articleContent';
+import { resolvePdfPath, formatAuthorList, formatCiteAsAuthors, uniqueAffiliations, formatShortDate, abstractParagraphs } from '@/utils/articleContent';
 import ArticleDownloads from './ArticleDownloads.astro';
 import type { CollectionEntry } from 'astro:content';
 
@@ -40,13 +40,7 @@ const authorsFormatted = authors ? formatAuthorList(authors) : authorLine ?? nul
 const citeAsAuthors = authors ? formatCiteAsAuthors(authors) : authorLine ?? null;
 const institutions = authors ? uniqueAffiliations(authors) : [];
 
-// Abstract may be an object with content array or a simple string
-const abstractParagraphs: Array<{ text: string }> = (() => {
-  if (!abstract) return [];
-  if (typeof abstract === 'string') return [{ text: abstract }];
-  const a = abstract as { content?: Array<{ text?: string; type?: string }> };
-  return (a.content ?? []).filter((n) => n.type === 'paragraph' && n.text) as Array<{ text: string }>;
-})();
+const paragraphs = abstractParagraphs(abstract);
 ---
 
 <header class="article-header">
@@ -89,10 +83,10 @@ const abstractParagraphs: Array<{ text: string }> = (() => {
     </p>
   )}
 
-  {abstractParagraphs.length > 0 && (
+  {paragraphs.length > 0 && (
     <section id="abstract" class="article-section article-header__abstract">
       <h2>Abstract</h2>
-      {abstractParagraphs.map((p) => <p set:html={p.text} />)}
+      {paragraphs.map((p) => <p set:html={p.text} />)}
     </section>
   )}
 

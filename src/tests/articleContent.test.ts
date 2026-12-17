@@ -10,6 +10,7 @@ import {
   formatLongDate,
   formatShortDate,
   suppliedSectionTitle,
+  abstractParagraphs,
 } from '@/utils/articleContent';
 
 const person = (preferred: string, index: string) => ({
@@ -223,5 +224,33 @@ describe('suppliedSectionTitle', () => {
     expect(suppliedSectionTitle('')).toBeUndefined();
     expect(suppliedSectionTitle('   ')).toBeUndefined();
     expect(suppliedSectionTitle(null)).toBeUndefined();
+  });
+});
+
+describe('abstractParagraphs', () => {
+  it('wraps a plain-string abstract as one paragraph', () => {
+    expect(abstractParagraphs('An abstract.')).toEqual([{ text: 'An abstract.' }]);
+  });
+
+  it('keeps only paragraphs with text from a content array', () => {
+    const abstract = {
+      content: [
+        { type: 'paragraph', text: 'First.' },
+        { type: 'paragraph', text: '' },
+        { type: 'heading', text: 'Not a paragraph' },
+        { type: 'paragraph', text: 'Second.' },
+      ],
+    };
+    expect(abstractParagraphs(abstract)).toEqual([
+      { type: 'paragraph', text: 'First.' },
+      { type: 'paragraph', text: 'Second.' },
+    ]);
+  });
+
+  it('returns no paragraphs when there is no abstract', () => {
+    expect(abstractParagraphs(undefined)).toEqual([]);
+    expect(abstractParagraphs('')).toEqual([]);
+    expect(abstractParagraphs({})).toEqual([]);
+    expect(abstractParagraphs({ content: [] })).toEqual([]);
   });
 });

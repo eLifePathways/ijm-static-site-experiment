@@ -234,3 +234,13 @@ export function suppliedSectionTitle(title: unknown): string | undefined {
   const trimmed = title.trim();
   return trimmed && trimmed !== PLACEHOLDER_SECTION_TITLE ? title : undefined;
 }
+
+// The abstract arrives either as a plain string or as an object with a
+// `content` array; returns the paragraphs to render, or [] when the article
+// has no abstract.
+export function abstractParagraphs(abstract: unknown): Array<{ text: string }> {
+  if (!abstract) return [];
+  if (typeof abstract === 'string') return [{ text: abstract }];
+  const a = abstract as { content?: Array<{ text?: string; type?: string }> };
+  return (a.content ?? []).filter((n) => n.type === 'paragraph' && n.text) as Array<{ text: string }>;
+}
