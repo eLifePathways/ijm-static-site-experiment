@@ -15,8 +15,8 @@ importers:
         specifier: ^6.0.1
         version: 6.0.1
       '@fontsource-variable/noto-serif':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.1
+        version: 6.0.1
       '@pagefind/default-ui':
         specifier: ^1.6.0
         version: 1.6.0
@@ -521,8 +521,8 @@ packages:
   '@fontsource-variable/noto-sans@6.0.1':
     resolution: {integrity: sha512-zl/s0uTGqGF5ghyVh0wxO8ERn2qj5i0DM8dJ4+G4ciSMFQm9V07HaqdXyvz3wsl+13D3yTeDycVtX1janVz2Ng==}
 
-  '@fontsource-variable/noto-serif@5.3.1':
-    resolution: {integrity: sha512-huxuz7yZHMGGKTV+DYNnjQ5u8cVUXjh69GaIvQJiPUQiCNKnA5KS5wnaYd5UPJDAwf28AgNNWAOqPq8uem5jVg==}
+  '@fontsource-variable/noto-serif@6.0.1':
+    resolution: {integrity: sha512-+Ovqwty2Wb/yf1IotLV4LSFXupI81UhTKspVCB76p0xed0mN10cK5asD8bL15zNMjT7Pu6z4WLq9JxZq97PXPw==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -2851,7 +2851,7 @@ snapshots:
 
   '@fontsource-variable/noto-sans@6.0.1': {}
 
-  '@fontsource-variable/noto-serif@5.3.1': {}
+  '@fontsource-variable/noto-serif@6.0.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
